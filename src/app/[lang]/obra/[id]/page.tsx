@@ -223,11 +223,13 @@ export default async function ObraPage({ params }: Props) {
                 <p className="lead" style={{ margin: 0, maxWidth: 680, whiteSpace: "pre-line" }}>{obra.sinopsis}</p>
               </>
             ) : null}
-            <div className="actions acciones-ficha">
-              <EditarFicha dueno={obra.creacion} href={`/panel/obra/${obra.id}`} texto={t("Editar obra")} />
-              <ObraActions obraId={obra.id} />
-              <StoryBoton obraId={obra.id} titulo={obra.titulo} personasEnObra={[...new Set(equipo.map((c) => c.persona.id))]} />
-            </div>
+          </div>
+        </div>
+        <div className="wrap">
+          <div className="actions acciones-ficha">
+            <EditarFicha dueno={obra.creacion} href={`/panel/obra/${obra.id}`} texto={t("Editar obra")} />
+            <ObraActions obraId={obra.id} />
+            <StoryBoton obraId={obra.id} titulo={obra.titulo} personasEnObra={[...new Set(equipo.map((c) => c.persona.id))]} />
           </div>
         </div>
       </HeroTono>

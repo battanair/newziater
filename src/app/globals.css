@@ -661,3 +661,17 @@ a:not(.btn):not(.chip):not(.card):hover { color: var(--papel); text-decoration: 
 .btn-primary, .btn-primary:hover, .btn-primary:focus-visible, .btn-primary:active { color: var(--foco-tinta) !important; }
 .btn-on, .btn-on:hover, .chip-foco, .chip-foco:hover, button.chip[aria-pressed="true"]:hover { color: var(--sala) !important; }
 .btn-on:hover, .chip-foco:hover, button.chip[aria-pressed="true"]:hover { background: var(--papel); }
+/* Ficha de obra: «Puntuar» al lado de la nota; botones en una sola fila a todo el ancho */
+.nota-media-fila { flex-direction: row; align-items: center; gap: 12px; }
+.acciones-ficha { grid-template-columns: none !important; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); margin: 0 !important; padding-bottom: 36px; }
+.acciones-ficha .btn { padding: 4px 8px; white-space: normal; line-height: 1.15; text-align: center; min-height: 52px; }
+.hero-ficha-in { padding-bottom: 28px !important; }
+@media (max-width: 640px) {
+  .chips-nota { flex-direction: column; align-items: flex-start; gap: 10px; }
+  .nota-media .puntuar-pop { left: 0; right: auto; }
+  .nota-media { align-items: flex-start; text-align: left; }
+  .nota-media-dato { align-items: flex-start; }
+  .acciones-ficha { gap: 6px !important; padding-bottom: 24px; }
+  .acciones-ficha .btn { font-size: 13px; padding: 4px 4px; min-height: 56px; }
+  .acciones-ficha .btn svg { display: none; }
+}
