@@ -16,7 +16,7 @@ import { VistaElenco } from "@/components/VistaElenco";
 import { contactoDistribucion } from "@/lib/ficha-tecnica";
 import { Trailer } from "@/components/Trailer";
 import { StoryBoton } from "@/components/StoryBoton";
-import { Valoracion } from "@/components/Valoracion";
+import { NotaMedia, Valoracion } from "@/components/Valoracion";
 import { fechaCorta, partirFunciones, OG_POR_DEFECTO, fotosDe, T_OG, agruparPorDepartamento, cld, departamento, instagramHandle, enlaceSeguro, instagramUrl, nombreCompleto, obraActiva, periodo, recortar, tramo } from "@/lib/format";
 import { SITE_URL } from "@/lib/firebase-config";
 
@@ -201,10 +201,13 @@ export default async function ObraPage({ params }: Props) {
               <Link href="/obras">{t("Obras")}</Link>
               {generos[0] ? <> / <Link href={`/obras?genero=${encodeURIComponent(generos[0])}`}>{t(generos[0])}</Link></> : null}
             </nav>
-            <div className="chips" style={{ display: "flex", flexWrap: "wrap", gap: 8, marginBottom: 16 }}>
+            <div className="chips-nota">
+            <div className="chips" style={{ display: "flex", flexWrap: "wrap", gap: 8 }}>
               {proximas.length ? <span className="chip chip-foco chip-dot">{t("En cartel · {fecha}", { fecha: fechaCorta(proximas[0].fecha, lang) })}</span> : obraActiva(obra) ? <span className="chip chip-foco chip-dot">{t("En activo")}</span> : <span className="chip">{t("Finalizada")}</span>}
               {generos.map((g) => <span key={g} className="chip">{t(g)}</span>)}
               {obra.gira ? <a href="#gira" className="chip chip-ok">{t("Disponible para gira")}</a> : null}
+            </div>
+            <NotaMedia obraId={obra.id} votos={obra.votos} nota={obra.nota} />
             </div>
             <h1 className="h1">{obra.titulo}</h1>
             {cuando || productora || obra.compania ? (
@@ -215,17 +218,17 @@ export default async function ObraPage({ params }: Props) {
             ) : null}
             </div>
             <Valoracion obraId={obra.id} votos={obra.votos} nota={obra.nota} />
-            <div className="actions">
-              <EditarFicha dueno={obra.creacion} href={`/panel/obra/${obra.id}`} texto={t("Editar obra")} />
-              <ObraActions obraId={obra.id} />
-              <StoryBoton obraId={obra.id} titulo={obra.titulo} personasEnObra={[...new Set(equipo.map((c) => c.persona.id))]} />
-            </div>
             {obra.sinopsis ? (
               <>
                 <h2 className="eyebrow" style={{ margin: "36px 0 10px" }}>{t("Sinopsis")}</h2>
                 <p className="lead" style={{ margin: 0, maxWidth: 680, whiteSpace: "pre-line" }}>{obra.sinopsis}</p>
               </>
             ) : null}
+            <div className="actions acciones-ficha">
+              <EditarFicha dueno={obra.creacion} href={`/panel/obra/${obra.id}`} texto={t("Editar obra")} />
+              <ObraActions obraId={obra.id} />
+              <StoryBoton obraId={obra.id} titulo={obra.titulo} personasEnObra={[...new Set(equipo.map((c) => c.persona.id))]} />
+            </div>
           </div>
         </div>
       </HeroTono>

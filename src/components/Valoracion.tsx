@@ -15,6 +15,35 @@ import { useToast } from "./Toast";
 // transacción, se actualizan los contadores de la obra (votos, suma, media y
 // puntuación). Las reglas de Firestore comprueban que los números cuadran,
 // así que nadie puede inflar la nota de una obra.
+const EVENTO_NOTA = "ziater-nota";
+
+/** Nota media de la obra, en pequeño, arriba a la derecha de la ficha. Se actualiza al votar. */
+export function NotaMedia({ obraId, votos: v0 = 0, nota: n0 = 0 }: { obraId: string; votos?: number; nota?: number }) {
+  const t = useT();
+  const lang = useIdioma();
+  const [stats, setStats] = useState({ votos: v0, nota: n0 });
+  useEffect(() => {
+    const oir = (e: Event) => {
+      const d = (e as CustomEvent<{ obraId: string; votos: number; nota: number }>).detail;
+      if (d?.obraId === obraId) setStats({ votos: d.votos, nota: d.nota });
+    };
+    window.addEventListener(EVENTO_NOTA, oir);
+    return () => window.removeEventListener(EVENTO_NOTA, oir);
+  }, [obraId]);
+  return (
+    <div className="nota-media" aria-label={t("Valoración Ziater")}>
+      {stats.votos ? (
+        <>
+          <span className="nota-media-cifra"><span aria-hidden="true">★ </span>{stats.nota.toLocaleString(LOCALE[lang], { maximumFractionDigits: 1 })}<span className="nota-media-de">/10</span></span>
+          <span className="nota-media-votos">{stats.votos} {stats.votos === 1 ? t("voto") : t("votos")}</span>
+        </>
+      ) : (
+        <span className="nota-media-votos">{t("Sin votos aún")}</span>
+      )}
+    </div>
+  );
+}
+
 export function Valoracion({ obraId, votos: v0 = 0, nota: n0 = 0 }: { obraId: string; votos?: number; nota?: number }) {
   const t = useT();
   const lang = useIdioma();
@@ -50,6 +79,7 @@ export function Valoracion({ obraId, votos: v0 = 0, nota: n0 = 0 }: { obraId: st
       });
       setMia(nota);
       setStats(res);
+      window.dispatchEvent(new CustomEvent(EVENTO_NOTA, { detail: { obraId, ...res } }));
       avisar(t("Nota guardada: {nota}. También la hemos añadido a «La he visto».", { nota: nota }));
       anadirALista(user.uid, "vistas", obraId).catch(() => {}); // puntuarla implica haberla visto
       setEstado("idle");
@@ -61,21 +91,7 @@ export function Valoracion({ obraId, votos: v0 = 0, nota: n0 = 0 }: { obraId: st
 
   const activa = hover || mia;
   return (
-    <dl className="stats" style={{ alignItems: "flex-end" }}>
-      <div>
-        <dt>{t("Valoración Ziater")}</dt>
-        <dd style={{ display: "flex", alignItems: "baseline", gap: 8 }}>
-          {stats.votos ? (
-            <>
-              <span style={{ color: "var(--foco)" }} aria-hidden="true">★</span>
-              <span style={{ fontSize: 32 }}>{stats.nota.toLocaleString(LOCALE[lang], { maximumFractionDigits: 1 })}</span>
-              <span className="muted" style={{ fontSize: 15, fontWeight: 400 }}>/10 · {stats.votos} {stats.votos === 1 ? t("voto") : t("votos")}</span>
-            </>
-          ) : (
-            <span className="muted" style={{ fontSize: 16, fontWeight: 400 }}>{t("Aún sin votos. ¡Sé la primera persona!")}</span>
-          )}
-        </dd>
-      </div>
+    <dl className="stats">
       <div className="votar">
         <dt>{mia ? t("Tu nota: {mia}", { mia: mia }) : t("¿La has visto? Puntúala")}</dt>
         <dd role="group" aria-label={t("Tu nota de 1 a 10")} className="notas" onMouseLeave={() => setHover(0)}>

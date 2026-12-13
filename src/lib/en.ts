@@ -131,6 +131,7 @@ export const EN: Record<string, string> = {
   "Aún no hay visitas registradas.": "No visits recorded yet.",
   "Aún no tienes ficha de artista": "You don't have an artist profile yet",
   "Aún sin votos. ¡Sé la primera persona!": "No ratings yet. Be the first!",
+  "Sin votos aún": "No ratings yet",
   "A–Z": "A–Z",
   "Basada en": "Based on",
   "basada en": "based on",
