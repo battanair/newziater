@@ -121,15 +121,15 @@ function Lista({ tipo, user }: { tipo: Tipo; user: User }) {
               const o = obras.get(n.obra);
               if (!o) return null;
               return (
-                <li key={n.obra} className="career" style={{ gridTemplateColumns: "56px minmax(0,1fr) auto" }}>
+                <li key={n.obra} className="career" style={{ gridTemplateColumns: "56px minmax(0,1fr) auto", alignItems: "start" }}>
                   {cld(o.cartel, T_MINI) ? <img src={cld(o.cartel, T_MINI)} alt="" className="thumb" style={{ width: 48, height: 72 }} loading="lazy" /> : <span className="thumb" style={{ width: 48, height: 72, background: colorCartel(o.id) }} />}
                   <span>
                     <Link href={`/obra/${o.id}`} style={{ fontWeight: 600, fontSize: 17 }}>{o.titulo}</Link>
                     <span className="hint" style={{ display: "block" }}>{[periodo(o.anoinicio, o.anofin, lang), o.votos ? t("Media del público: {nota}", { nota: numero(lang, o.nota ?? 0) }) : ""].filter(Boolean).join(" · ")}</span>
                   </span>
-                  <span style={{ textAlign: "right" }}>
-                    <span className="serif" style={{ fontSize: 30, fontWeight: 600 }}><span style={{ color: "var(--foco)", fontSize: 20 }} aria-hidden="true">★ </span>{n.nota}</span>
-                    <Link href={`/obra/${o.id}`} className="hint" style={{ display: "block" }}>{t("Cambiar nota")}</Link>
+                  <span style={{ textAlign: "right", lineHeight: 1.2 }}>
+                    <span style={{ fontWeight: 700, fontSize: 17, whiteSpace: "nowrap" }}><span aria-hidden="true">★ </span>{n.nota}</span>
+                    <Link href={`/obra/${o.id}`} className="hint" style={{ display: "block", fontSize: 13 }}>{t("Cambiar nota")}</Link>
                   </span>
                 </li>
               );
