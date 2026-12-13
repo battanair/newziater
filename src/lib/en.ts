@@ -132,6 +132,7 @@ export const EN: Record<string, string> = {
   "Aún no tienes ficha de artista": "You don't have an artist profile yet",
   "Aún sin votos. ¡Sé la primera persona!": "No ratings yet. Be the first!",
   "Sin votos aún": "No ratings yet",
+  "Puntuar": "Rate",
   "Gratis para consultar y para participar.": "Free to browse and free to take part.",
   "Tu trayectoria en una ficha pública, como un CV.": "Your career on a public profile, like a CV.",
   "Sube tus obras con elenco y fotos: tus compañeros quedan enlazados.": "Add your shows with cast and photos: your colleagues get linked.",

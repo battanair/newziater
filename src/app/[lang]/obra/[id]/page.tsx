@@ -16,7 +16,7 @@ import { VistaElenco } from "@/components/VistaElenco";
 import { contactoDistribucion } from "@/lib/ficha-tecnica";
 import { Trailer } from "@/components/Trailer";
 import { StoryBoton } from "@/components/StoryBoton";
-import { NotaMedia, Valoracion } from "@/components/Valoracion";
+import { Valoracion } from "@/components/Valoracion";
 import { fechaCorta, partirFunciones, OG_POR_DEFECTO, fotosDe, T_OG, agruparPorDepartamento, cld, departamento, instagramHandle, enlaceSeguro, instagramUrl, nombreCompleto, obraActiva, periodo, recortar, tramo } from "@/lib/format";
 import { SITE_URL } from "@/lib/firebase-config";
 
@@ -207,7 +207,7 @@ export default async function ObraPage({ params }: Props) {
               {generos.map((g) => <span key={g} className="chip">{t(g)}</span>)}
               {obra.gira ? <a href="#gira" className="chip chip-ok">{t("Disponible para gira")}</a> : null}
             </div>
-            <NotaMedia obraId={obra.id} votos={obra.votos} nota={obra.nota} />
+            <Valoracion obraId={obra.id} votos={obra.votos} nota={obra.nota} />
             </div>
             <h1 className="h1">{obra.titulo}</h1>
             {cuando || productora || obra.compania ? (
@@ -217,7 +217,6 @@ export default async function ObraPage({ params }: Props) {
               </p>
             ) : null}
             </div>
-            <Valoracion obraId={obra.id} votos={obra.votos} nota={obra.nota} />
             {obra.sinopsis ? (
               <>
                 <h2 className="eyebrow" style={{ margin: "36px 0 10px" }}>{t("Sinopsis")}</h2>

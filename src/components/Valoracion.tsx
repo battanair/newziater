@@ -2,7 +2,7 @@
 
 import { LOCALE } from "@/lib/i18n";
 
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { useRouter, useT, useIdioma } from "@/components/Idioma";
 import { doc, getDoc, runTransaction, serverTimestamp } from "firebase/firestore";
 import { db } from "@/lib/firebase-client";
@@ -15,35 +15,6 @@ import { useToast } from "./Toast";
 // transacción, se actualizan los contadores de la obra (votos, suma, media y
 // puntuación). Las reglas de Firestore comprueban que los números cuadran,
 // así que nadie puede inflar la nota de una obra.
-const EVENTO_NOTA = "ziater-nota";
-
-/** Nota media de la obra, en pequeño, arriba a la derecha de la ficha. Se actualiza al votar. */
-export function NotaMedia({ obraId, votos: v0 = 0, nota: n0 = 0 }: { obraId: string; votos?: number; nota?: number }) {
-  const t = useT();
-  const lang = useIdioma();
-  const [stats, setStats] = useState({ votos: v0, nota: n0 });
-  useEffect(() => {
-    const oir = (e: Event) => {
-      const d = (e as CustomEvent<{ obraId: string; votos: number; nota: number }>).detail;
-      if (d?.obraId === obraId) setStats({ votos: d.votos, nota: d.nota });
-    };
-    window.addEventListener(EVENTO_NOTA, oir);
-    return () => window.removeEventListener(EVENTO_NOTA, oir);
-  }, [obraId]);
-  return (
-    <div className="nota-media" aria-label={t("Valoración Ziater")}>
-      {stats.votos ? (
-        <>
-          <span className="nota-media-cifra"><span aria-hidden="true">★ </span>{stats.nota.toLocaleString(LOCALE[lang], { maximumFractionDigits: 1 })}<span className="nota-media-de">/10</span></span>
-          <span className="nota-media-votos">{stats.votos} {stats.votos === 1 ? t("voto") : t("votos")}</span>
-        </>
-      ) : (
-        <span className="nota-media-votos">{t("Sin votos aún")}</span>
-      )}
-    </div>
-  );
-}
-
 export function Valoracion({ obraId, votos: v0 = 0, nota: n0 = 0 }: { obraId: string; votos?: number; nota?: number }) {
   const t = useT();
   const lang = useIdioma();
@@ -54,6 +25,18 @@ export function Valoracion({ obraId, votos: v0 = 0, nota: n0 = 0 }: { obraId: st
   const [stats, setStats] = useState({ votos: v0, nota: n0 });
   const [estado, setEstado] = useState<"idle" | "saving" | "error">("idle");
   const avisar = useToast();
+  const [abierto, setAbierto] = useState(false);
+  const caja = useRef<HTMLDivElement>(null);
+
+  // El desplegable se cierra al pulsar fuera o con Escape
+  useEffect(() => {
+    if (!abierto) return;
+    const fuera = (e: PointerEvent) => { if (caja.current && !caja.current.contains(e.target as Node)) setAbierto(false); };
+    const tecla = (e: KeyboardEvent) => { if (e.key === "Escape") setAbierto(false); };
+    document.addEventListener("pointerdown", fuera);
+    document.addEventListener("keydown", tecla);
+    return () => { document.removeEventListener("pointerdown", fuera); document.removeEventListener("keydown", tecla); };
+  }, [abierto]);
 
   useEffect(() => {
     if (!user) return;
@@ -79,7 +62,7 @@ export function Valoracion({ obraId, votos: v0 = 0, nota: n0 = 0 }: { obraId: st
       });
       setMia(nota);
       setStats(res);
-      window.dispatchEvent(new CustomEvent(EVENTO_NOTA, { detail: { obraId, ...res } }));
+      setAbierto(false);
       avisar(t("Nota guardada: {nota}. También la hemos añadido a «La he visto».", { nota: nota }));
       anadirALista(user.uid, "vistas", obraId).catch(() => {}); // puntuarla implica haberla visto
       setEstado("idle");
@@ -91,27 +74,44 @@ export function Valoracion({ obraId, votos: v0 = 0, nota: n0 = 0 }: { obraId: st
 
   const activa = hover || mia;
   return (
-    <dl className="stats">
-      <div className="votar">
-        <dt>{mia ? t("Tu nota: {mia}", { mia: mia }) : t("¿La has visto? Puntúala")}</dt>
-        <dd role="group" aria-label={t("Tu nota de 1 a 10")} className="notas" onMouseLeave={() => setHover(0)}>
-          {Array.from({ length: 10 }, (_, i) => i + 1).map((n) => (
-            <button
-              key={n}
-              type="button"
-              aria-label={t("Puntuar con {n}", { n: n })}
-              aria-pressed={mia === n}
-              disabled={estado === "saving"}
-              onMouseEnter={() => setHover(n)}
-              onClick={() => votar(n)}
-              className={n <= activa ? "on" : undefined}
-            >
-              {n}
-            </button>
-          ))}
-        </dd>
-        {estado === "error" ? <p className="error" role="alert" style={{ margin: "6px 0 0" }}>{t("No se pudo guardar tu nota. Inténtalo de nuevo.")}</p> : null}
+    <div className="nota-media" ref={caja}>
+      <div className="nota-media-fila">
+        <span className="nota-media-dato" aria-label={t("Valoración Ziater")}>
+          {stats.votos ? (
+            <>
+              <span className="nota-media-cifra"><span aria-hidden="true">★ </span>{stats.nota.toLocaleString(LOCALE[lang], { maximumFractionDigits: 1 })}<span className="nota-media-de">/10</span></span>
+              <span className="nota-media-votos">{stats.votos} {stats.votos === 1 ? t("voto") : t("votos")}</span>
+            </>
+          ) : (
+            <span className="nota-media-votos">{t("Sin votos aún")}</span>
+          )}
+        </span>
+        <button type="button" className={`btn btn-puntuar ${mia ? "btn-on" : ""}`} aria-expanded={abierto} aria-haspopup="true" onClick={() => (user ? setAbierto(!abierto) : router.push(`/login?next=/obra/${obraId}`))}>
+          {mia ? t("Tu nota: {mia}", { mia: mia }) : t("Puntuar")} <span aria-hidden="true">▾</span>
+        </button>
       </div>
-    </dl>
+      {abierto ? (
+        <div className="puntuar-pop">
+          <p className="puntuar-tit">{t("¿La has visto? Puntúala")}</p>
+          <div role="group" aria-label={t("Tu nota de 1 a 10")} className="notas" onMouseLeave={() => setHover(0)}>
+            {Array.from({ length: 10 }, (_, i) => i + 1).map((n) => (
+              <button
+                key={n}
+                type="button"
+                aria-label={t("Puntuar con {n}", { n: n })}
+                aria-pressed={mia === n}
+                disabled={estado === "saving"}
+                onMouseEnter={() => setHover(n)}
+                onClick={() => votar(n)}
+                className={n <= activa ? "on" : undefined}
+              >
+                {n}
+              </button>
+            ))}
+          </div>
+          {estado === "error" ? <p className="error" role="alert" style={{ margin: "8px 0 0" }}>{t("No se pudo guardar tu nota. Inténtalo de nuevo.")}</p> : null}
+        </div>
+      ) : null}
+    </div>
   );
 }

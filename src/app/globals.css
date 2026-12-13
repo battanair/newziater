@@ -645,3 +645,12 @@ a:hover { color: var(--papel); text-decoration: underline; text-underline-offset
 /* Botón claro (p. ej. «Continuar con Google»): blanco con borde negro, legible en ambos modos */
 .btn-light { background: var(--campo); color: var(--papel); border: var(--grueso) solid var(--linea); }
 .btn-light:hover { background: var(--butaca); color: var(--papel); }
+/* Ficha de obra: puntuar en un desplegable junto a la nota */
+.nota-media { position: relative; }
+.nota-media-fila { display: flex; flex-direction: column; align-items: flex-end; gap: 8px; }
+.nota-media-dato { display: flex; flex-direction: column; align-items: flex-end; }
+.btn-puntuar { min-height: 36px; padding: 0 12px; font-size: 14px; background: var(--campo); white-space: nowrap; }
+.btn-puntuar.btn-on { background: var(--papel); color: var(--sala); }
+.puntuar-pop { position: absolute; right: 0; top: calc(100% + 8px); z-index: 40; width: min(320px, calc(100vw - 40px)); padding: 14px; background: var(--campo); border: var(--grueso) solid var(--linea); box-shadow: 6px 6px 0 var(--linea); color: var(--papel); }
+.puntuar-tit { margin: 0 0 10px; font-size: 14px; font-weight: 600; text-align: left; }
+.puntuar-pop .notas { grid-template-columns: repeat(5, minmax(0, 1fr)) !important; }
