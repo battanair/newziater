@@ -21,26 +21,24 @@ async function fuente(familia: string, peso: number, texto: string): Promise<Arr
 }
 
 export default async function Imagen() {
-  const [serif, sans] = await Promise.all([fuente("Fraunces", 600, "ZIATER" + TITULO), fuente("Source+Sans+3", 600, PIE)]);
+  // Diseño «Cartel»: marfil y negro, titular estrecho en mayúsculas
+  const [cond, marca, texto] = await Promise.all([
+    fuente("Barlow+Condensed", 800, TITULO.toUpperCase()),
+    fuente("Archivo", 900, "ziater"),
+    fuente("Archivo", 600, PIE),
+  ]);
   const fonts = [
-    ...(serif ? [{ name: "Fraunces", data: serif, weight: 600 as const, style: "normal" as const }] : []),
-    ...(sans ? [{ name: "Source Sans 3", data: sans, weight: 600 as const, style: "normal" as const }] : []),
+    ...(cond ? [{ name: "Barlow Condensed", data: cond, weight: 800 as const, style: "normal" as const }] : []),
+    ...(marca ? [{ name: "Archivo", data: marca, weight: 900 as const, style: "normal" as const }] : []),
+    ...(texto ? [{ name: "Archivo", data: texto, weight: 600 as const, style: "normal" as const }] : []),
   ];
-  const [antes, despues] = TITULO.split("no se queda");
   return new ImageResponse(
     (
-      <div style={{ width: "100%", height: "100%", display: "flex", flexDirection: "column", justifyContent: "space-between", background: "#131210", padding: "72px 80px", fontFamily: "Fraunces" }}>
-        <div style={{ display: "flex", alignItems: "center", gap: 18, color: "#f3ede2", fontSize: 44, letterSpacing: 6 }}>
-          <div style={{ width: 16, height: 16, borderRadius: 999, background: "#c9a063" }} />
-          ZIATER
-        </div>
-        <div style={{ display: "flex", flexWrap: "wrap", color: "#f3ede2", fontSize: 84, lineHeight: 1.08, maxWidth: 1000 }}>
-          <span>{antes.trim()}&nbsp;</span>
-          <span style={{ color: "#c9a063" }}>no se queda{despues}</span>
-        </div>
-        <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", color: "#d3c8b6", fontSize: 30, fontFamily: "Source Sans 3" }}>
+      <div style={{ width: "100%", height: "100%", display: "flex", flexDirection: "column", justifyContent: "space-between", background: "#f4efe2", color: "#000", padding: "56px 72px", fontFamily: "Archivo" }}>
+        <div style={{ display: "flex", paddingBottom: 18, borderBottom: "6px solid #000", fontSize: 58, fontWeight: 900, letterSpacing: -2.5 }}>ziater</div>
+        <div style={{ display: "flex", fontFamily: "Barlow Condensed", fontWeight: 800, fontSize: 112, lineHeight: 0.9, maxWidth: 1050, textTransform: "uppercase" }}>{TITULO}</div>
+        <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", paddingTop: 18, borderTop: "6px solid #000", fontSize: 30, fontWeight: 600 }}>
           <span>{PIE}</span>
-          <div style={{ width: 120, height: 4, background: "#c9a063", borderRadius: 4 }} />
         </div>
       </div>
     ),

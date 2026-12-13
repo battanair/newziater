@@ -170,7 +170,6 @@ button.chip[aria-pressed="true"] { background: var(--foco-suave); color: var(--p
 
 /* ---------- Tarjetas ---------- */
 .panel { background: var(--butaca); border: 1px solid var(--borde-panel); border-radius: var(--radio); padding: 22px; }
-.panel-foco { border-color: var(--foco-borde); background: var(--panel-foco); }
 .panel-peligro { background: transparent; border-color: var(--peligro); }
 .panel h2.eyebrow { margin-bottom: 12px; }
 /* Marco 2:3 común a carteles y retratos */
@@ -571,11 +570,8 @@ a:hover { color: var(--papel); text-decoration: underline; text-underline-offset
 .chip-ok { border-color: var(--ok); background: var(--ok-fondo); color: var(--ok); }
 /* Paneles */
 .panel { border: 1.5px solid var(--linea); border-radius: 0; background: var(--butaca); }
-.panel-foco { background: var(--papel); color: var(--sala); border-color: var(--papel); }
-.panel-foco .soft, .panel-foco .muted, .panel-foco .hint, .panel-foco .eyebrow { color: var(--sala); }
-.panel-foco .btn-primary { background: var(--sala); color: var(--papel); border-color: var(--sala); }
-.panel-foco .btn { border-color: var(--sala); color: var(--sala); }
-.panel-foco a:not(.btn) { color: var(--sala); text-decoration: underline; }
+/* Panel destacado: blanco con borde grueso (se lee bien con formularios y botones dentro) */
+.panel-foco { background: var(--campo); border: var(--grueso) solid var(--linea); color: var(--papel); }
 .modal-caja, .suggest, .ayuda-pop, .tile, .grafico-tip { border-radius: 0; border: 1.5px solid var(--linea); }
 /* Carteles y retratos: marco negro grueso; el fondo es el tono del propio cartel */
 .poster, .avatar { border: var(--grueso) solid var(--linea); border-radius: 0; background-color: var(--tono-vacio); }
@@ -654,3 +650,10 @@ a:hover { color: var(--papel); text-decoration: underline; text-underline-offset
 .puntuar-pop { position: absolute; right: 0; top: calc(100% + 8px); z-index: 40; width: min(320px, calc(100vw - 40px)); padding: 14px; background: var(--campo); border: var(--grueso) solid var(--linea); box-shadow: 6px 6px 0 var(--linea); color: var(--papel); }
 .puntuar-tit { margin: 0 0 10px; font-size: 14px; font-weight: 600; text-align: left; }
 .puntuar-pop .notas { grid-template-columns: repeat(5, minmax(0, 1fr)) !important; }
+/* Pantalla de carga */
+.cargando { min-height: 60vh; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 18px; }
+.cargando-marca { font-family: var(--font-sans), sans-serif; font-weight: 900; font-size: 44px; letter-spacing: -0.045em; line-height: 1; }
+.cargando-barra { width: 160px; height: 8px; border: 2px solid var(--linea); overflow: hidden; }
+.cargando-barra > span { display: block; width: 40%; height: 100%; background: var(--papel); animation: cargando 1s ease-in-out infinite alternate; }
+@keyframes cargando { from { transform: translateX(-10%); } to { transform: translateX(160%); } }
+@media (prefers-reduced-motion: reduce) { .cargando-barra > span { animation: none; width: 100%; } }
