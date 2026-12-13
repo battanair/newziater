@@ -45,7 +45,7 @@ function Bienvenida({ user }: { user: User }) {
 
       <div className="field" style={{ maxWidth: 620, margin: "28px 0" }}>
         <label className="label" htmlFor="nombre">{t("Tu nombre artístico")}</label>
-        <input id="nombre" className="input" style={{ height: 60, fontSize: 18, background: "var(--papel)", color: "var(--sala)" }} value={nombre} onChange={(e) => setNombre(e.target.value)} maxLength={120} autoFocus />
+        <input id="nombre" className="input" style={{ height: 60, fontSize: 18 }} value={nombre} onChange={(e) => setNombre(e.target.value)} maxLength={120} autoFocus />
       </div>
 
       {nombre.trim() ? <p className="muted">{matches.length ? (matches.length === 1 ? t("1 ficha coincide") : t("{n} fichas coinciden", { n: matches.length })) : t("No hay fichas con ese nombre")}</p> : null}

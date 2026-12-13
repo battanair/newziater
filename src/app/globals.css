@@ -642,3 +642,6 @@ a:hover { color: var(--papel); text-decoration: underline; text-underline-offset
 .pasos-lista .paso.siguiente strong { font-size: 18px; }
 .pasos-lista .btn { min-height: 40px; padding: 0 16px; }
 @media (max-width: 520px) { .pasos-lista .paso { flex-wrap: wrap; } .pasos-lista .paso > .btn { margin-left: 38px; } }
+/* Botón claro (p. ej. «Continuar con Google»): blanco con borde negro, legible en ambos modos */
+.btn-light { background: var(--campo); color: var(--papel); border: var(--grueso) solid var(--linea); }
+.btn-light:hover { background: var(--butaca); color: var(--papel); }
