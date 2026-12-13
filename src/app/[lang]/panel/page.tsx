@@ -154,11 +154,11 @@ function PasosArtista({ d }: { d: Datos }) {
   const p = d.persona!;
   const pasos = [
     { ok: Boolean(p.foto), l: "Añade tu retrato", d: "Las fichas con foto se visitan mucho más.", href: "/panel/ficha" },
-    { ok: (p.biografia ?? "").length > 80, l: "Escribe tu biografía", d: "Unas líneas sobre quién eres y qué haces.", href: "/panel/ficha" },
-    { ok: (p.roles ?? []).length > 0, l: "Elige tus roles", d: "Interpretación, dirección, dramaturgia… Así te encuentran en las búsquedas.", href: "/panel/ficha" },
-    { ok: d.creditos >= 3, l: "Añade al menos 3 obras", d: d.creditos ? t("Llevas {n}. Añade las obras en las que has trabajado.", { n: d.creditos }) : "Añade las obras en las que has trabajado: tu trayectoria es tu CV.", href: "/panel/ficha#creditos" },
-    { ok: d.obrasCreadas > 0, l: "Sube una obra que falte en Ziater", d: "Con su cartel, elenco y fechas. Tus compañeros quedarán enlazados.", href: "/panel/obra/nueva" },
-    { ok: Boolean(p.instagram), l: "Añade tu Instagram", d: "Para que puedan seguirte desde tu ficha.", href: "/panel/ficha" },
+    { ok: (p.biografia ?? "").length > 80, l: "Escribe tu biografía", d: "Unas líneas sobre quién eres.", href: "/panel/ficha" },
+    { ok: (p.roles ?? []).length > 0, l: "Elige tus roles", d: "Así te encuentran en las búsquedas.", href: "/panel/ficha" },
+    { ok: d.creditos >= 3, l: "Añade al menos 3 obras", d: d.creditos ? t("Llevas {n}.", { n: d.creditos }) : "Tu trayectoria es tu CV.", href: "/panel/ficha#creditos" },
+    { ok: d.obrasCreadas > 0, l: "Sube una obra que falte en Ziater", d: "Tus compañeros quedarán enlazados.", href: "/panel/obra/nueva" },
+    { ok: Boolean(p.instagram), l: "Añade tu Instagram", d: "Para que te sigan desde tu ficha.", href: "/panel/ficha" },
     ...(d.pendientes ? [{ ok: false, l: "Confirma tus créditos pendientes", d: d.pendientes === 1 ? t("1 crédito por confirmar") : t("{n} créditos por confirmar", { n: d.pendientes }), href: "/panel/vinculos" }] : []),
   ];
   const hechos = pasos.filter((x) => x.ok).length;
@@ -168,26 +168,26 @@ function PasosArtista({ d }: { d: Datos }) {
   if (!siguiente) {
     return (
       <div className="panel panel-foco" style={{ marginBottom: 28, display: "flex", flexWrap: "wrap", gap: 14, alignItems: "center", justifyContent: "space-between" }}>
-        <span><strong style={{ display: "block" }}>{t("¡Tu ficha está completa!")}</strong><span className="hint">{t("Compártela como si fuera tu CV: en tu bio de Instagram, en tus stories o al escribir a una sala.")}</span></span>
+        <span><strong style={{ display: "block" }}>{t("¡Tu ficha está completa!")}</strong><span className="hint">{t("Compártela como si fuera tu CV.")}</span></span>
         <Link href={`/persona/${p.id}`} className="btn btn-primary">{t("Ver mi ficha pública")}</Link>
       </div>
     );
   }
 
   return (
-    <section className="panel panel-foco" style={{ marginBottom: 28 }} aria-labelledby="pasos-tit">
+    <section className="panel pasos-panel" style={{ marginBottom: 28 }} aria-labelledby="pasos-tit">
       <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "space-between", alignItems: "baseline", gap: 8 }}>
-        <h2 id="pasos-tit" className="h3" style={{ margin: 0 }}>{t("Tus próximos pasos")}</h2>
+        <h2 id="pasos-tit" className="h2" style={{ margin: 0 }}>{t("Tus próximos pasos")}</h2>
         <span className="hint">{t("{hechos} de {total} hechos", { hechos, total: pasos.length })}</span>
       </div>
       <div className="progress" style={{ margin: "12px 0 6px" }} aria-hidden="true"><span style={{ width: `${pct}%` }} /></div>
-      <ol className="pasos">
+      <ol className="pasos-lista">
         {pasos.map((x) => (
           <li key={x.l} className={x.ok ? "paso hecho" : x === siguiente ? "paso siguiente" : "paso"}>
             <span className="paso-marca" aria-hidden="true">{x.ok ? "✓" : ""}</span>
             <span style={{ flex: 1, minWidth: 0 }}>
               <strong style={{ display: "block" }}>{t(x.l)}{x.ok ? <span className="sr-only">{" "}{t("(hecho)")}</span> : null}</strong>
-              {!x.ok ? <span className="hint">{t(x.d)}</span> : null}
+              {x === siguiente ? <span className="hint">{t(x.d)}</span> : null}
             </span>
             {!x.ok ? <Link href={x.href} className={x === siguiente ? "btn btn-primary" : "btn"}>{x === siguiente ? t("Empezar") : t("Ir")}</Link> : null}
           </li>

@@ -70,28 +70,24 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
         <div className="que-es-intro">
           <p className="eyebrow" style={{ marginBottom: 12 }}>{t("Qué es Ziater")}</p>
           <h2 id="que-es-ziater" className="h2" style={{ margin: "0 0 12px" }}>{t("La memoria viva de las artes escénicas.")}</h2>
-          <p className="soft" style={{ margin: 0, maxWidth: 720 }}>{t("Ziater es una base de datos abierta de teatro, danza, circo, impro y musical. Cada obra aparece con su elenco, su equipo, sus fechas y dónde verla. Cada artista, con su trayectoria. Consultarla y participar es gratis.")}</p>
+          <p className="soft" style={{ margin: 0, maxWidth: 720 }}>{t("Gratis para consultar y para participar.")}</p>
         </div>
         <div className="que-es-cols">
           <div className="panel que-es-col">
             <h3 className="que-es-tit">{t("Si eres artista")}</h3>
             <ul className="que-es-lista">
-              <li>{t("Tu trayectoria completa en una ficha pública, para compartirla como si fuera tu CV.")}</li>
-              <li>{t("Si ya tienes ficha, la reclamas. Si no, la creas en un minuto.")}</li>
-              <li>{t("Sube tus obras con elenco, equipo y fotos: tus compañeros quedan enlazados.")}</li>
-              <li>{t("Anuncia tus funciones con la sala, la fecha y el enlace a las entradas.")}</li>
-              <li>{t("Registra los relevos: elenco original, el actual y quienes han pasado por la obra.")}</li>
+              <li>{t("Tu trayectoria en una ficha pública, como un CV.")}</li>
+              <li>{t("Sube tus obras con elenco y fotos: tus compañeros quedan enlazados.")}</li>
+              <li>{t("Anuncia tus funciones con el enlace a las entradas.")}</li>
             </ul>
             <Link href="/signup?profesional=1" className="btn btn-primary">{t("Crear o reclamar mi ficha")}</Link>
           </div>
           <div className="panel que-es-col">
             <h3 className="que-es-tit">{t("Si eres público")}</h3>
             <ul className="que-es-lista">
-              <li>{t("Descubre qué hay en cartel, en qué sala y con enlace a las entradas.")}</li>
-              <li>{t("Busca cualquier obra, artista, compañía o sala y mira quién hizo qué.")}</li>
+              <li>{t("Mira qué hay en cartel y dónde.")}</li>
               <li>{t("Puntúa lo que has visto y apunta lo que quieres ver.")}</li>
-              <li>{t("Sigue a tus artistas favoritos y verás sus obras en tu portada.")}</li>
-              <li>{t("¿Falta algo o hay un error? Sugiere el cambio y ayuda a completar las fichas.")}</li>
+              <li>{t("Sigue a tus artistas y verás sus obras en tu portada.")}</li>
             </ul>
             <Link href="/signup" className="btn">{t("Crear mi cuenta gratis")}</Link>
           </div>
