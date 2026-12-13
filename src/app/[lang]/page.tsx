@@ -113,7 +113,7 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
               {cart.ciudades.slice(0, 8).map((c) => <Link key={c.slug} href={`/cartelera/${c.slug}`} className="chip" style={{ minHeight: 36, padding: "0 12px", fontSize: 14 }}>{t("Esta semana en {nombre}", { nombre: c.nombre })}</Link>)}
             </nav>
           ) : null}
-          <div className="grid-posters">{enCartel.map((o) => <ObraCard key={o.id} obra={o} etiqueta={t("Próxima: {fecha}", { fecha: fechaCorta(o.proxima, lang) })} />)}</div>
+          <div className="grid-posters desliza">{enCartel.map((o) => <ObraCard key={o.id} obra={o} etiqueta={t("Próxima: {fecha}", { fecha: fechaCorta(o.proxima, lang) })} />)}</div>
         </section>
       ) : null}
 
