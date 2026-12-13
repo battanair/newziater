@@ -679,3 +679,11 @@ a:not(.btn):not(.chip):not(.card):hover { color: var(--papel); text-decoration: 
 .sinopsis { margin: 0; max-width: 680px; white-space: pre-line; font-size: 17px; line-height: 1.42; color: var(--texto-2); }
 .hero-ficha[data-tono] .sinopsis { color: #111; }
 @media (max-width: 640px) { .sinopsis { font-size: 16px; line-height: 1.4; } }
+/* Artistas destacados en portada: una sola fila */
+@media (min-width: 641px) {
+  .grid-people.una-fila { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+}
+@media (min-width: 641px) and (max-width: 980px) {
+  .grid-people.una-fila { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .grid-people.una-fila > :nth-child(n+5) { display: none; }
+}

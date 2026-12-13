@@ -2,7 +2,7 @@ import { idiomaDePagina } from "@/lib/idioma-servidor";
 import { alternos, idiomaDe } from "@/lib/i18n";
 import type { Metadata } from "next";
 import Link from "@/components/Idioma";
-import { artistasDestacados, cartelera, obrasEnCartel, obrasMejorValoradas, obrasRecientes, productorasDestacadas } from "@/lib/data";
+import { artistasAlAzar, cartelera, obrasEnCartel, obrasMejorValoradas, obrasRecientes, productorasDestacadas } from "@/lib/data";
 import { fechaCorta, hoyES } from "@/lib/format";
 import { ParaTi } from "@/components/ParaTi";
 import { ObraCard, PersonaCard, ProductoraCard, JsonLd } from "@/components/Cards";
@@ -23,7 +23,7 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
     obrasEnCartel(hoyES(), 6),
     obrasMejorValoradas(12),
     obrasRecientes(12),
-    artistasDestacados(12),
+    artistasAlAzar(6),
     productorasDestacadas(8),
     cartelera(hoyES()),
   ]);
@@ -141,11 +141,10 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
           <div className="section-head">
             <div>
               <h2 className="h2">{t("Artistas destacados")}</h2>
-              <p className="muted" style={{ margin: "6px 0 0" }}>{t("De las obras mejor valoradas")}</p>
             </div>
             <Link href="/personas" style={{ color: "var(--foco)", fontWeight: 600 }}>{t("Todos los artistas →")}</Link>
           </div>
-          <div className="grid-people desliza">{artistas.map((p) => <PersonaCard key={p.id} persona={p} />)}</div>
+          <div className="grid-people una-fila desliza">{artistas.map((p) => <PersonaCard key={p.id} persona={p} />)}</div>
         </section>
       ) : null}
 

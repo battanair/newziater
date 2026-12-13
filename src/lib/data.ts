@@ -128,6 +128,18 @@ export const artistasDestacados = memo("artistasDestacados", async (n: number): 
   return personas.sort((a, b) => Number(Boolean(cld(b.foto, "x"))) - Number(Boolean(cld(a.foto, "x")))).slice(0, n);
 });
 
+/** Artistas para la portada, por ahora al azar (los que tienen foto primero). Se baraja en cada regeneración de la página. */
+export const poolArtistas = memo("poolArtistas", async (): Promise<Persona[]> => {
+  const s = await getDocs(query(collection(db, "persona"), limit(400))).catch(() => null);
+  return (s?.docs ?? []).map((d) => withId<Persona>(d)).filter((p) => Boolean(p.Nombre?.trim()));
+});
+export async function artistasAlAzar(n: number): Promise<Persona[]> {
+  const todas = [...(await poolArtistas())];
+  for (let i = todas.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [todas[i], todas[j]] = [todas[j], todas[i]]; }
+  const conFoto = todas.filter((p) => cld(p.foto, "x")), sinFoto = todas.filter((p) => !cld(p.foto, "x"));
+  return [...conFoto, ...sinFoto].slice(0, n);
+}
+
 // ---------- Listados paginados (cursor) ----------
 export const POR_PAGINA = 24;
 export type OrdenObras = "valoradas" | "recientes" | "titulo";
