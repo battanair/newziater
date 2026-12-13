@@ -219,8 +219,8 @@ export default async function ObraPage({ params }: Props) {
             </div>
             {obra.sinopsis ? (
               <>
-                <h2 className="eyebrow" style={{ margin: "36px 0 10px" }}>{t("Sinopsis")}</h2>
-                <p className="lead" style={{ margin: 0, maxWidth: 680, whiteSpace: "pre-line" }}>{obra.sinopsis}</p>
+                <h2 className="eyebrow" style={{ margin: "28px 0 8px" }}>{t("Sinopsis")}</h2>
+                <p className="sinopsis">{obra.sinopsis}</p>
               </>
             ) : null}
           </div>
