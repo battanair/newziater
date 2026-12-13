@@ -147,8 +147,8 @@ export function AuthForm({ mode }: { mode: "login" | "signup" }) {
           <button type="button" className="btn btn-ghost" onClick={() => reset(document.getElementById("auth-form") as HTMLFormElement)}>{t("He olvidado mi contraseña")}</button>
         ) : null}
       </form>
-      <p className="soft" style={{ marginTop: 24 }}>
-        {mode === "signup" ? <>{t("¿Ya tienes cuenta?")}{" "}<Link href={`/login?next=${encodeURIComponent(next)}`} style={{ color: "var(--foco)" }}>{t("Entra")}</Link></> : <>{t("¿No tienes cuenta?")}{" "}<Link href="/signup" style={{ color: "var(--foco)" }}>{t("Regístrate")}</Link></>}
+      <p className="soft" style={{ marginTop: 28, display: "flex", flexWrap: "wrap", alignItems: "center", gap: 12 }}>
+        {mode === "signup" ? <>{t("¿Ya tienes cuenta?")}<Link href={`/login?next=${encodeURIComponent(next)}`} className="btn">{t("Entra")}</Link></> : <>{t("¿No tienes cuenta?")}<Link href="/signup" className="btn">{t("Regístrate")}</Link></>}
       </p>
     </main>
   );
