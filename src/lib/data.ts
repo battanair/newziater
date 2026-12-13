@@ -169,10 +169,22 @@ async function paginaObrasSinCache(opts: OpcionesPagina): Promise<Pagina<Obra>> 
     // Antes de migrar, "valoradas" y "recientes" pueden venir vacías: se muestran por título
     if (!s.docs.length && opts.orden !== "titulo") return paginaObrasSinCache({ ...opts, orden: "titulo" });
     const docs = s.docs.slice(0, POR_PAGINA);
-    return { items: docs.map((d) => withId<Obra>(d)), siguiente: s.docs.length > POR_PAGINA ? docs[docs.length - 1].id : undefined };
+    const items = docs.map((d) => withId<Obra>(d));
+    const siguiente = s.docs.length > POR_PAGINA ? docs[docs.length - 1].id : undefined;
+    // «Mejor valoradas»: cuando se acaban las obras con nota, se completa la página con otras al azar
+    if (opts.orden === "valoradas" && !siguiente && items.length < POR_PAGINA) items.push(...(await obrasSinNotaAlAzar(POR_PAGINA - items.length, opts.genero)));
+    return { items, siguiente };
   }
 }
 export const paginaObras = memo("paginaObras", paginaObrasSinCache);
+
+/** Obras sin ninguna nota, barajadas, para rellenar «Mejor valoradas». */
+async function obrasSinNotaAlAzar(n: number, genero?: string): Promise<Obra[]> {
+  const s = await getDocs(query(collection(db, "obra"), limit(500))).catch(() => null);
+  const sinNota = (s?.docs ?? []).map((d) => withId<Obra>(d)).filter((o) => o.puntuacion == null && o.titulo?.trim() && (!genero || (o.categoria ?? []).includes(genero)));
+  for (let i = sinNota.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [sinNota[i], sinNota[j]] = [sinNota[j], sinNota[i]]; }
+  return sinNota.slice(0, n);
+}
 
 /** ¿Tiene alguna obra confirmada? (los créditos pendientes aún no salen en la ficha) */
 async function tieneObras(idPersona: string): Promise<boolean> {
