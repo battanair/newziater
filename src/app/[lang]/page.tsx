@@ -50,7 +50,7 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
             "@id": `${SITE_URL}/#organizacion`,
             name: "Ziater",
             url: SITE_URL,
-            logo: { "@type": "ImageObject", url: `${SITE_URL}/icon-512.png`, width: 512, height: 512 },
+            logo: { "@type": "ImageObject", url: `${SITE_URL}/icono-cartel-512.png`, width: 512, height: 512 },
             description: t("Base de datos abierta de las artes escénicas: obras, artistas y compañías de teatro, danza, circo e improvisación."),
           },
         ]}

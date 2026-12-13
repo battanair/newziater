@@ -78,7 +78,7 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 a { color: inherit; text-decoration: none; }
-a:hover { color: var(--foco); }
+a:not(.btn):not(.chip):hover { color: var(--foco); }
 img { max-width: 100%; display: block; }
 button, input, select, textarea { font: inherit; color: inherit; }
 :focus-visible { outline: 2px solid var(--foco); outline-offset: 2px; border-radius: 6px; }
@@ -106,8 +106,8 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .side-col { flex: 1 1 280px; display: flex; flex-direction: column; gap: 16px; }
 .section-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 8px 16px; margin-bottom: 20px; }
 .section-head p { font-size: 14px; }
-.section-head > a { color: var(--texto-2) !important; font-weight: 500 !important; font-size: 15px; }
-.section-head > a:hover { color: var(--foco) !important; }
+.section-head > a:not(.btn):not(.chip) { color: var(--texto-2) !important; font-weight: 500 !important; font-size: 15px; }
+.section-head > a:not(.btn):not(.chip):hover { color: var(--foco) !important; }
 .grid-posters { display: grid; grid-template-columns: repeat(auto-fill, minmax(165px, 1fr)); gap: 32px 24px; }
 .grid-people { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 32px 24px; }
 .stack { display: flex; flex-direction: column; gap: 16px; }
@@ -526,7 +526,7 @@ html[data-sesion] .solo-sin-sesion { display: none; }
 
 /* ============ Diseño «Cartel»: piezas ============ */
 :focus-visible { outline: 3px solid var(--papel); outline-offset: 2px; border-radius: 0; }
-a:hover { color: var(--papel); text-decoration: underline; text-underline-offset: 3px; }
+a:not(.btn):not(.chip):not(.card):hover { color: var(--papel); text-decoration: underline; text-underline-offset: 3px; }
 .card:hover, .btn:hover, .chip:hover, .tab:hover, .suggest-item:hover, .tabbar a:hover, .logo:hover { text-decoration: none; }
 /* Titulares: estrechos, en mayúsculas, como los de un cartel */
 .display, .h1, .h2 { font-family: var(--font-serif), 'Arial Narrow', sans-serif; font-weight: 800; text-transform: uppercase; letter-spacing: -0.005em; }
@@ -538,7 +538,7 @@ a:hover { color: var(--papel); text-decoration: underline; text-underline-offset
 .acento, .enlace { color: var(--papel); }
 .enlace { text-decoration-color: currentColor; }
 .section-head { border-top: var(--grueso) solid var(--linea); padding-top: 16px; }
-.section-head > a { color: var(--papel) !important; font-weight: 700 !important; text-decoration: underline; text-underline-offset: 3px; }
+.section-head > a:not(.btn):not(.chip) { color: var(--papel) !important; font-weight: 700 !important; text-decoration: underline; text-underline-offset: 3px; }
 /* Cabecera y pie */
 .header { border-bottom: var(--grueso) solid var(--linea); backdrop-filter: none; }
 .logo { font-family: var(--font-sans), sans-serif; font-weight: 900; font-size: 27px; letter-spacing: -0.045em; text-transform: lowercase; }
@@ -601,7 +601,7 @@ a:hover { color: var(--papel); text-decoration: underline; text-underline-offset
 .carrusel-item, .visor-img, .carrusel-btn { border-radius: 0; }
 :root[data-modo="oscuro"] .hero-ficha { background: transparent; }
 .poster { align-items: flex-end; }
-.hero-ficha .breadcrumb a, .hero-ficha .soft a { color: inherit !important; text-decoration: underline; text-underline-offset: 3px; }
+.hero-ficha .breadcrumb a, .hero-ficha .soft a:not(.btn):not(.chip) { color: inherit !important; text-decoration: underline; text-underline-offset: 3px; }
 .hero-ficha[data-tono] .soft, .hero-ficha[data-tono] .muted, .hero-ficha[data-tono] .breadcrumb { color: #1d1d1d; }
 @media (max-width: 640px) {
   .hero-cab .h1 { font-size: clamp(34px, 10.5vw, 46px); line-height: .9; padding-right: 8px; }
@@ -657,3 +657,7 @@ a:hover { color: var(--papel); text-decoration: underline; text-underline-offset
 .cargando-barra > span { display: block; width: 40%; height: 100%; background: var(--papel); animation: cargando 1s ease-in-out infinite alternate; }
 @keyframes cargando { from { transform: translateX(-10%); } to { transform: translateX(160%); } }
 @media (prefers-reduced-motion: reduce) { .cargando-barra > span { animation: none; width: 100%; } }
+/* Botones y etiquetas oscuras: el texto claro se mantiene también al pasar el ratón o tocar */
+.btn-primary, .btn-primary:hover, .btn-primary:focus-visible, .btn-primary:active { color: var(--foco-tinta) !important; }
+.btn-on, .btn-on:hover, .chip-foco, .chip-foco:hover, button.chip[aria-pressed="true"]:hover { color: var(--sala) !important; }
+.btn-on:hover, .chip-foco:hover, button.chip[aria-pressed="true"]:hover { background: var(--papel); }
