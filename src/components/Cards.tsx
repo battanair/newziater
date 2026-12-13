@@ -5,13 +5,17 @@ import Link, { useIdioma, useT } from "@/components/Idioma";
 import { numero } from "@/lib/i18n";
 import Image from "next/image";
 import type { Obra, Persona, Productora, Sala } from "@/lib/types";
+import { useTono } from "@/lib/tono";
 import { T_CARTEL, T_LOGO, T_RETRATO, cld, colorCartel, iniciales, nombreCompleto, obraActiva, periodo } from "@/lib/format";
 
-export function Poster({ obra, sizes = "200px", priority = false }: { obra: Pick<Obra, "id" | "titulo" | "cartel">; sizes?: string; priority?: boolean }) {
+export function Poster({ obra, sizes = "200px", priority = false, pestana }: { obra: Pick<Obra, "id" | "titulo" | "cartel">; sizes?: string; priority?: boolean; pestana?: string }) {
   const t = useT();
   const src = cld(obra.cartel, T_CARTEL);
+  const tono = useTono(pestana ? obra.cartel : undefined);
+  const estilo = { background: src ? undefined : colorCartel(obra.id), "--tono": src ? tono : colorCartel(obra.id) } as React.CSSProperties;
   return (
-    <span className="poster" style={{ background: colorCartel(obra.id) }}>
+    <span className="poster" style={estilo}>
+      {pestana ? <span className="pestana">{pestana}</span> : null}
       {src ? (
         <Image src={src} alt={t("Cartel de {titulo}", { titulo: obra.titulo })} fill sizes={sizes} priority={priority} />
       ) : (
@@ -27,12 +31,12 @@ export function ObraCard({ obra, etiqueta }: { obra: Obra; etiqueta?: string }) 
   const cat = obra.categoria?.filter(Boolean)[0];
   return (
     <Link href={`/obra/${obra.id}`} className="card" style={{ display: "block" }}>
-      <Poster obra={obra} />
+      <Poster obra={obra} pestana={cat ? t(cat) : undefined} />
       <span className="card-title" style={{ display: "flex", justifyContent: "space-between", gap: 8 }}>
         <span>{obra.titulo}</span>
-        {obra.votos ? <span style={{ whiteSpace: "nowrap", fontSize: 14 }}><span style={{ color: "var(--foco)" }} aria-hidden="true">★</span> {obra.nota !== undefined ? numero(lang, obra.nota) : null}<span className="sr-only">{" "}{t("de 10")}</span></span> : null}
+        {obra.votos ? <span style={{ whiteSpace: "nowrap", fontSize: 14 }}><span aria-hidden="true">★</span> {obra.nota !== undefined ? numero(lang, obra.nota) : null}<span className="sr-only">{" "}{t("de 10")}</span></span> : null}
       </span>
-      <span className="card-sub">{[cat ? t(cat) : "", periodo(obra.anoinicio, obra.anofin, lang)].filter(Boolean).join(" · ")}</span>
+      <span className="card-sub">{periodo(obra.anoinicio, obra.anofin, lang)}</span>
       {etiqueta ? <span className="card-sub" style={{ color: "var(--foco)", fontWeight: 600 }}>{etiqueta}</span> : obraActiva(obra) ? <span className="card-sub" style={{ color: "var(--foco)" }}>{t("En activo")}</span> : null}
     </Link>
   );

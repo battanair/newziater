@@ -1,6 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { notFound } from "next/navigation";
-import { Fraunces, Source_Sans_3 } from "next/font/google";
+import { Archivo, Barlow_Condensed } from "next/font/google";
 import "../globals.css";
 import { AuthProvider } from "@/components/AuthProvider";
 import { SCRIPT_SESION } from "@/lib/sesion";
@@ -19,9 +19,9 @@ import { IdiomaProvider } from "@/components/Idioma";
 import { IDIOMAS, OG_LOCALE, esIdioma, traductor } from "@/lib/i18n";
 import { fijarIdioma } from "@/lib/idioma-servidor";
 
-// Dos fuentes legibles: Fraunces para titulares y Source Sans 3 para el texto.
-const serif = Fraunces({ subsets: ["latin"], variable: "--font-serif", display: "swap", weight: ["500", "600"] });
-const sans = Source_Sans_3({ subsets: ["latin"], variable: "--font-sans", display: "swap", weight: ["400", "500", "600", "700"] });
+// Diseño «Cartel»: Barlow Condensed para titulares (estrecha, en mayúsculas) y Archivo para el texto.
+const serif = Barlow_Condensed({ subsets: ["latin"], variable: "--font-serif", display: "swap", weight: ["700", "800"] });
+const sans = Archivo({ subsets: ["latin"], variable: "--font-sans", display: "swap" });
 
 type P = Promise<{ lang: string }>;
 
@@ -47,7 +47,7 @@ export async function generateMetadata({ params }: { params: P }): Promise<Metad
   };
 }
 
-export const viewport: Viewport = { themeColor: "#131210", width: "device-width", initialScale: 1 };
+export const viewport: Viewport = { themeColor: "#f4efe2", width: "device-width", initialScale: 1 };
 
 export default async function RootLayout({ children, params }: { children: React.ReactNode; params: P }) {
   const l = (await params).lang;
@@ -57,7 +57,7 @@ export default async function RootLayout({ children, params }: { children: React
   return (
     <html lang={lang} className={`${serif.variable} ${sans.variable}`} suppressHydrationWarning>
       <head>
-        {/* Aplica el modo claro guardado antes de pintar, sin destello */}
+        {/* Aplica el modo oscuro guardado antes de pintar, sin destello */}
         <script dangerouslySetInnerHTML={{ __html: SCRIPT_MODO }} />
         <script dangerouslySetInnerHTML={{ __html: SCRIPT_SESION }} />
       </head>

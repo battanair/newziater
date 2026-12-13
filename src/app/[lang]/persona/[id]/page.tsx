@@ -1,4 +1,5 @@
 import { idiomaDePagina } from "@/lib/idioma-servidor";
+import { HeroTono } from "@/components/HeroTono";
 import { OG_LOCALE, alternos, idiomaDe, ruta, traductor } from "@/lib/i18n";
 import type { Metadata } from "next";
 import Link from "@/components/Idioma";
@@ -99,14 +100,14 @@ export default async function PersonaPage({ params }: Props) {
         }}
       />
 
-      <section className="hero-ficha">
+      <HeroTono imagen={persona.foto}>
         <div className="wrap hero-ficha-in">
           <div className="hero-media" style={{ maxWidth: 300 }}>
-            <div style={{ position: "relative", aspectRatio: "2/3", borderRadius: 8, overflow: "hidden", background: colorCartel(persona.id), display: "flex", alignItems: "center", justifyContent: "center" }}>
+            <div style={{ position: "relative", aspectRatio: "2/3", border: "var(--grueso) solid var(--linea)", overflow: "hidden", background: colorCartel(persona.id), display: "flex", alignItems: "center", justifyContent: "center" }}>
               {cld(persona.foto, T_RETRATO) ? (
                 <Image src={cld(persona.foto, T_RETRATO)!} alt={t("Foto de {nombre}", { nombre: nombre })} fill sizes="300px" priority style={{ objectFit: "cover" }} />
               ) : (
-                <span className="serif" style={{ fontSize: 96, color: "#f6e6cc" }} aria-hidden="true">{iniciales(nombre)}</span>
+                <span className="serif" style={{ fontSize: 96, color: "#000" }} aria-hidden="true">{iniciales(nombre)}</span>
               )}
             </div>
           </div>
@@ -150,7 +151,7 @@ export default async function PersonaPage({ params }: Props) {
             </div>
           </div>
         </div>
-      </section>
+      </HeroTono>
 
       {conocida.length ? (
         <section className="wrap section">

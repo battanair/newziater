@@ -8,7 +8,7 @@ export function Footer() {
   return (
     <footer className="footer">
       <div className="wrap footer-in">
-        <span className="serif" style={{ fontSize: 20, color: "var(--papel)", fontWeight: 700, letterSpacing: ".04em" }}>{t("ZIATER")}</span>
+        <span className="logo">{t("ZIATER")}</span>
         <nav aria-label={t("Pie")} style={{ display: "flex", flexWrap: "wrap", gap: 20 }}>
           <Link href="/cartelera">{t("Cartelera")}</Link>
           <Link href="/obras">{t("Obras")}</Link>

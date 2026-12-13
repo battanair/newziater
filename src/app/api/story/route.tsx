@@ -1,7 +1,7 @@
 import { ImageResponse } from "next/og";
 import { equipoDeObra, getObra, validId } from "@/lib/data";
 import { idiomaDe, traductor } from "@/lib/i18n";
-import { colorCartel, cld, nombreCompleto, partirFunciones, fechaCorta, periodo } from "@/lib/format";
+import { colorCartelOscuro, cld, nombreCompleto, partirFunciones, fechaCorta, periodo } from "@/lib/format";
 import { ipDe, limitar } from "@/lib/limite";
 
 // Imagen vertical (1080×1920) para compartir una obra en stories de Instagram,
@@ -79,7 +79,7 @@ export async function GET(req: Request) {
           ZIATER
         </div>
         <div style={{ display: "flex", marginTop: 48, fontFamily: "Fraunces", fontSize: 54, color: ORO }}>{cabecera}</div>
-        <div style={{ display: "flex", marginTop: 36, width: PW, height: PH, borderRadius: 26, overflow: "hidden", background: colorCartel(obra.id), boxShadow: "0 30px 80px rgba(0,0,0,.55)", alignItems: "flex-end", justifyContent: "flex-start" }}>
+        <div style={{ display: "flex", marginTop: 36, width: PW, height: PH, borderRadius: 26, overflow: "hidden", background: colorCartelOscuro(obra.id), boxShadow: "0 30px 80px rgba(0,0,0,.55)", alignItems: "flex-end", justifyContent: "flex-start" }}>
           {cartel ? (
             // eslint-disable-next-line @next/next/no-img-element
             <img src={cartel} width={PW} height={PH} style={{ width: PW, height: PH, objectFit: "cover" }} alt="" />

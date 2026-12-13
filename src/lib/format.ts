@@ -95,12 +95,20 @@ export function agruparPorDepartamento<T extends Pick<Credito, "puesto">>(items:
     .map(([dep, items]) => ({ dep, items }));
 }
 
-/** Color de cartel estable a partir del id, para cuando no hay imagen. */
-const POSTERS = ["#8E1E24", "#24413B", "#2B2F4A", "#4A2E1E", "#3D3550", "#5A2A2E"];
-export function colorCartel(id: string): string {
+/** Color de cartel estable a partir del id, para cuando no hay imagen: tonos suaves sobre los que se lee el negro. */
+const POSTERS = ["#D9B8A8", "#B9C7B5", "#B7BDD0", "#D4BE9C", "#C6BAD0", "#D7B0B0"];
+const POSTERS_OSCUROS = ["#8E1E24", "#24413B", "#2B2F4A", "#4A2E1E", "#3D3550", "#5A2A2E"];
+function hashId(id: string): number {
   let h = 0;
   for (const ch of id) h = (h * 31 + ch.charCodeAt(0)) >>> 0;
-  return POSTERS[h % POSTERS.length];
+  return h;
+}
+export function colorCartel(id: string): string {
+  return POSTERS[hashId(id) % POSTERS.length];
+}
+/** Versión oscura, para la imagen de stories (texto claro encima). */
+export function colorCartelOscuro(id: string): string {
+  return POSTERS_OSCUROS[hashId(id) % POSTERS_OSCUROS.length];
 }
 
 export const DEPARTAMENTOS = ["Interpretación", "Dirección", "Dramaturgia", "Ayudantía de dirección", "Producción", "Escenografía", "Iluminación", "Vestuario", "Sonido", "Música", "Coreografía", "Fotografía"];

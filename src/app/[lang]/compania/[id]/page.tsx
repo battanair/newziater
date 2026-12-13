@@ -51,7 +51,7 @@ export default async function CompaniaPage({ params }: Props) {
       <section className="hero-ficha">
         <div className="wrap hero-ficha-in">
           <div className="hero-media" style={{ maxWidth: 240 }}>
-            <div style={{ position: "relative", aspectRatio: "1", borderRadius: 16, overflow: "hidden", background: colorCartel(p.id), display: "flex", alignItems: "center", justifyContent: "center" }}>
+            <div style={{ position: "relative", aspectRatio: "1", border: "var(--grueso) solid var(--linea)", overflow: "hidden", background: colorCartel(p.id), display: "flex", alignItems: "center", justifyContent: "center" }}>
               {cld(p.foto_prod, T_LOGO) ? <Image src={cld(p.foto_prod, T_LOGO)!} alt={t("Logo de {nombre_prod}", { nombre_prod: p.nombre_prod })} fill sizes="240px" priority /> : <span className="serif" style={{ fontSize: 72 }}>{iniciales(p.nombre_prod)}</span>}
             </div>
           </div>

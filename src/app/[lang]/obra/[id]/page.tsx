@@ -1,4 +1,5 @@
 import { idiomaDePagina } from "@/lib/idioma-servidor";
+import { HeroTono } from "@/components/HeroTono";
 import { LOCALE, OG_LOCALE, alternos, idiomaDe, ruta, traductor } from "@/lib/i18n";
 import type { Metadata } from "next";
 import Link from "@/components/Idioma";
@@ -189,7 +190,7 @@ export default async function ObraPage({ params }: Props) {
         ]}
       />
 
-      <section className="hero-ficha">
+      <HeroTono imagen={obra.cartel}>
         <div className="wrap hero-ficha-in">
           <div className="hero-media">
             <Poster obra={obra} sizes="(max-width: 640px) 260px, 320px" priority />
@@ -227,7 +228,7 @@ export default async function ObraPage({ params }: Props) {
             ) : null}
           </div>
         </div>
-      </section>
+      </HeroTono>
 
       <div className="wrap row section">
         <div className="main-col">

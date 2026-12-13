@@ -7,12 +7,12 @@ type Modo = "oscuro" | "claro";
 export const CLAVE_MODO = "ziater-modo";
 
 /** Se inyecta en <head> para aplicar el modo guardado antes de pintar y evitar el destello. */
-export const SCRIPT_MODO = `try{if(localStorage.getItem("${CLAVE_MODO}")==="claro")document.documentElement.dataset.modo="claro"}catch(e){}`;
+export const SCRIPT_MODO = `try{if(localStorage.getItem("${CLAVE_MODO}")==="oscuro")document.documentElement.dataset.modo="oscuro"}catch(e){}`;
 
 function aplicar(m: Modo) {
-  if (m === "claro") document.documentElement.dataset.modo = "claro";
+  if (m === "oscuro") document.documentElement.dataset.modo = "oscuro";
   else delete document.documentElement.dataset.modo;
-  document.querySelector('meta[name="theme-color"]')?.setAttribute("content", m === "claro" ? "#f6f2ea" : "#131210");
+  document.querySelector('meta[name="theme-color"]')?.setAttribute("content", m === "oscuro" ? "#000000" : "#f4efe2");
 }
 
 const Sol = () => (
@@ -27,12 +27,12 @@ const Luna = () => (
   </svg>
 );
 
-/** Botón para cambiar entre fondo oscuro (por defecto) y claro. Recuerda la elección. */
+/** Botón para cambiar entre fondo marfil (por defecto) y negro. Recuerda la elección. */
 export function ModoToggle() {
   const t = useT();
-  const [modo, setModo] = useState<Modo>("oscuro");
+  const [modo, setModo] = useState<Modo>("claro");
   useEffect(() => {
-    setModo(document.documentElement.dataset.modo === "claro" ? "claro" : "oscuro");
+    setModo(document.documentElement.dataset.modo === "oscuro" ? "oscuro" : "claro");
   }, []);
 
   function cambiar() {
