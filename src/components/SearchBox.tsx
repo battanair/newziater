@@ -83,7 +83,7 @@ export function SearchBox({ hero = false, autoFocus = false }: { hero?: boolean;
               if (e.key === "Escape") setOpen(false);
             }}
           />
-          {hero ? <button type="submit" className="btn btn-light" style={{ background: "var(--sala)", color: "var(--papel)", borderColor: "var(--sala)" }}>{t("Buscar")}</button> : null}
+          {hero ? <button type="submit" className="btn btn-primary">{t("Buscar")}</button> : null}
         </label>
       </form>
       {open && results.length > 0 ? (

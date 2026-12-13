@@ -607,3 +607,6 @@ a:hover { color: var(--papel); text-decoration: underline; text-underline-offset
 .poster { align-items: flex-end; }
 .hero-ficha .breadcrumb a, .hero-ficha .soft a { color: inherit !important; text-decoration: underline; text-underline-offset: 3px; }
 .hero-ficha[data-tono] .soft, .hero-ficha[data-tono] .muted, .hero-ficha[data-tono] .breadcrumb { color: #1d1d1d; }
+@media (max-width: 640px) {
+  .hero-cab .h1 { font-size: clamp(34px, 10.5vw, 46px); line-height: .9; padding-right: 8px; }
+}
