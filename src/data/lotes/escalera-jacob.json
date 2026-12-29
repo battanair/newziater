@@ -1,0 +1,1286 @@
+{
+ "nombre": "La Escalera de Jacob · enero–febrero 2027",
+ "sala": {
+  "nombre": "La Escalera de Jacob",
+  "ciudad": "Madrid",
+  "direccion": "C/ Lavapiés, 9, 28012 Madrid",
+  "web": "https://www.laescaleradejacob.es",
+  "aforo": 60,
+  "descripcion": "Teatro y bar en Lavapiés desde 2005, con dos salas (Sala Teatro y Sala Cueva). Programa humor, impro, microteatro, magia, mentalismo y espectáculos infantiles en formato íntimo."
+ },
+ "obras": [
+  {
+   "titulo": "Todas las mujeres que fui",
+   "sinopsis": "Comedia musical drag. La diva Diana Dardo se despide de los escenarios con una noche de canciones, confesiones e invitadas, repasando todos los personajes que ha sido a lo largo de su carrera.",
+   "categoria": [
+    "Musical",
+    "Comedia"
+   ],
+   "anoinicio": "2026",
+   "duracion": 60,
+   "edad": "+16",
+   "idioma": "Castellano",
+   "compania": "De Tarde!",
+   "cartel_origen": "https://www.laescaleradejacob.es/uploads/eventos/images/la-nueva-obra-de-diana-dardo-teatro-drag-madrid_1795510782.jpg",
+   "fuente": "https://www.laescaleradejacob.es/cartelera/todas-las-mujeres-que-fui/",
+   "equipo": [
+    {
+     "nombre": "David Sánchez",
+     "dep": "Dirección"
+    },
+    {
+     "nombre": "Mario Manzanares",
+     "dep": "Dirección"
+    },
+    {
+     "nombre": "David Sánchez",
+     "dep": "Dramaturgia"
+    },
+    {
+     "nombre": "Mario Manzanares",
+     "dep": "Dramaturgia"
+    }
+   ],
+   "funciones": [
+    {
+     "fecha": "2027-01-09",
+     "hora": "23:00",
+     "sala": "La Escalera de Jacob",
+     "ciudad": "Madrid",
+     "entradas": "https://www.laescaleradejacob.es/cartelera/todas-las-mujeres-que-fui/"
+    },
+    {
+     "fecha": "2027-01-23",
+     "hora": "23:00",
+     "sala": "La Escalera de Jacob",
+     "ciudad": "Madrid",
+     "entradas": "https://www.laescaleradejacob.es/cartelera/todas-las-mujeres-que-fui/"
+    }
+   ]
+  },
+  {
+   "titulo": "Ídolos",
+   "sinopsis": "Rafa vive de enseñar su cuerpo en internet y convence a Leo, su compañero de piso sin blanca, para hacer lo mismo. El negocio crece, y con él la pregunta de hasta dónde están dispuestos a llegar.",
+   "categoria": [
+    "Comedia"
+   ],
+   "anoinicio": "2026",
+   "duracion": 60,
+   "edad": "+18",
+   "idioma": "Castellano",
+   "compania": "",
+   "cartel_origen": "https://www.laescaleradejacob.es/uploads/eventos/images/idolos-web_1794423382.jpg",
+   "fuente": "https://www.laescaleradejacob.es/cartelera/idolos/",
+   "equipo": [
+    {
+     "nombre": "Ray Alvarez",
+     "dep": "Dirección"
+    },
+    {
+     "nombre": "Paris Pesantes",
+     "dep": "Dramaturgia"
+    },
+    {
+     "nombre": "Jose Quero",
+     "dep": "Interpretación"
+    },
+    {
+     "nombre": "Mikel Sola",
+     "dep": "Interpretación"
+    }
+   ],
+   "funciones": [
+    {
+     "fecha": "2027-01-10",
+     "hora": "21:00",
+     "sala": "La Escalera de Jacob",
+     "ciudad": "Madrid",
+     "entradas": "https://www.laescaleradejacob.es/cartelera/idolos/"
+    },
+    {
+     "fecha": "2027-01-17",
+     "hora": "21:00",
+     "sala": "La Escalera de Jacob",
+     "ciudad": "Madrid",
+     "entradas": "https://www.laescaleradejacob.es/cartelera/idolos/"
+    },
+    {
+     "fecha": "2027-01-24",
+     "hora": "21:00",
+     "sala": "La Escalera de Jacob",
+     "ciudad": "Madrid",
+     "entradas": "https://www.laescaleradejacob.es/cartelera/idolos/"
+    },
+    {
+     "fecha": "2027-01-31",
+     "hora": "21:00",
+     "sala": "La Escalera de Jacob",
+     "ciudad": "Madrid",
+     "entradas": "https://www.laescaleradejacob.es/cartelera/idolos/"
+    }
+   ]
+  },
+  {
+   "titulo": "Cabárceno",
+   "sinopsis": "Pieza de microteatro sobre si queda algo en nosotros a salvo de convertirse en mercancía, y sobre el amor como último gesto de resistencia.",
+   "categoria": [
+    "Teatro"
+   ],
+   "anoinicio": "2026",
+   "duracion": 25,
+   "edad": "+13",
+   "idioma": "Castellano",
+   "compania": "",
+   "cartel_origen": "https://www.laescaleradejacob.es/uploads/eventos/images/cartel-cabar-nuevo-pdf_1795107677.jpg",
+   "fuente": "https://www.laescaleradejacob.es/cartelera/cabarceno/",
+   "equipo": [
+    {
+     "nombre": "Antonio Prieto",
+     "dep": "Dirección"
+    },
+    {
+     "nombre": "Antonio Prieto",
+     "dep": "Dramaturgia"
+    },
+    {
+     "nombre": "Irene Muro",
+     "dep": "Interpretación"
+    },
+    {
+     "nombre": "Óscar Fervaz",
+     "dep": "Interpretación"
+    }
+   ],
+   "funciones": [
+    {
+     "fecha": "2027-01-12",
+     "hora": "21:00",
+     "sala": "La Escalera de Jacob",
+     "ciudad": "Madrid",
+     "entradas": "https://www.laescaleradejacob.es/cartelera/cabarceno/"
+    }
+   ]
+  },
+  {
+   "titulo": "El Olimpo de las divas de Hollywood",
+   "sinopsis": "Cabaret con música, humor y poesía que recupera el glamour del Hollywood dorado para hablar de imperfecciones, diferencias y del derecho a ser quien uno quiere ser.",
+   "categoria": [
+    "Musical",
+    "Comedia"
+   ],
+   "anoinicio": "2026",
+   "duracion": 90,
+   "edad": "+16",
+   "idioma": "Castellano",
+   "compania": "",
+   "cartel_origen": "https://www.laescaleradejacob.es/uploads/eventos/images/portada-olimpo-web_1797354348.jpg",
+   "fuente": "https://www.laescaleradejacob.es/cartelera/el-olimpo-de-las-divas-de-hollywood/",
+   "equipo": [
+    {
+     "nombre": "Ana Isabel Vázquez Rodríguez",
+     "dep": "Dirección"
+    },
+    {
+     "nombre": "Ana Isabel Vázquez Rodríguez",
+     "dep": "Dramaturgia"
+    },
+    {
+     "nombre": "Berenice Bloom",
+     "dep": "Interpretación"
+    }
+   ],
+   "funciones": [
+    {
+     "fecha": "2027-01-15",
+     "hora": "22:30",
+     "sala": "La Escalera de Jacob",
+     "ciudad": "Madrid",
+     "entradas": "https://www.laescaleradejacob.es/cartelera/el-olimpo-de-las-divas-de-hollywood/"
+    },
+    {
+     "fecha": "2027-01-22",
+     "hora": "22:30",
+     "sala": "La Escalera de Jacob",
+     "ciudad": "Madrid",
+     "entradas": "https://www.laescaleradejacob.es/cartelera/el-olimpo-de-las-divas-de-hollywood/"
+    },
+    {
+     "fecha": "2027-01-29",
+     "hora": "22:30",
+     "sala": "La Escalera de Jacob",
+     "ciudad": "Madrid",
+     "entradas": "https://www.laescaleradejacob.es/cartelera/el-olimpo-de-las-divas-de-hollywood/"
+    }
+   ]
+  },
+  {
+   "titulo": "¡Salta! Jam de impro",
+   "sinopsis": "Jam de improvisación abierta de Modo Impro: quien quiera puede subir al escenario y el público decide lo que pasa. Cada noche es irrepetible.",
+   "categoria": [
+    "Impro"
+   ],
+   "anoinicio": "2026",
+   "duracion": 60,
+   "edad": "+16",
+   "idioma": "Castellano",
+   "compania": "Modo Impro",
+   "cartel_origen": "https://www.laescaleradejacob.es/uploads/eventos/images/jam-web-1_1798041312.jpg",
+   "fuente": "https://www.laescaleradejacob.es/cartelera/salta-jam-de-impro-de-modo-impro/",
+   "equipo": [
+    {
+     "nombre": "Gala Martínez-Romero Martín",
+     "dep": "Dirección"
+    }
+   ],
+   "funciones": [
+    {
+     "fecha": "2027-01-15",
+     "hora": "23:00",
+     "sala": "La Escalera de Jacob",
+     "ciudad": "Madrid",
+     "entradas": "https://www.laescaleradejacob.es/cartelera/salta-jam-de-impro-de-modo-impro/"
+    }
+   ]
+  },
+  {
+   "titulo": "Cuatro mil millones de hombres",
+   "sinopsis": "Microteatro de comedia. Diana tiene cuarenta años y un plan para ser madre que se viene abajo; con su mejor amigo Alex emprende una búsqueda contrarreloj de candidato, con ayuda de una inteligencia artificial.",
+   "categoria": [
+    "Teatro",
+    "Comedia"
+   ],
+   "anoinicio": "2026",
+   "duracion": 25,
+   "edad": "+16",
+   "idioma": "Castellano",
+   "compania": "",
+   "cartel_origen": "https://www.laescaleradejacob.es/uploads/eventos/images/web-si-o_1798051252.jpg",
+   "fuente": "https://www.laescaleradejacob.es/cartelera/cuatro-mil-millones-de-hombres/",
+   "equipo": [
+    {
+     "nombre": "Clairet Hernández",
+     "dep": "Dirección"
+    },
+    {
+     "nombre": "Clairet Hernández",
+     "dep": "Dramaturgia"
+    },
+    {
+     "nombre": "Fernando Bodega",
+     "dep": "Interpretación"
+    },
+    {
+     "nombre": "Clairet Hernández",
+     "dep": "Interpretación"
+    }
+   ],
+   "funciones": [
+    {
+     "fecha": "2027-02-02",
+     "hora": "20:00",
+     "sala": "La Escalera de Jacob",
+     "ciudad": "Madrid",
+     "entradas": "https://www.laescaleradejacob.es/cartelera/cuatro-mil-millones-de-hombres/"
+    },
+    {
+     "fecha": "2027-02-09",
+     "hora": "20:00",
+     "sala": "La Escalera de Jacob",
+     "ciudad": "Madrid",
+     "entradas": "https://www.laescaleradejacob.es/cartelera/cuatro-mil-millones-de-hombres/"
+    }
+   ]
+  },
+  {
+   "titulo": "Radio Liquen",
+   "sinopsis": "Olivia y Paula llevan años de becarias en el turno de noche de una emisora que no escucha nadie. Una noche pasan del aburrimiento a la rabia y deciden tomar la radio. Comedia con crítica social.",
+   "categoria": [
+    "Comedia"
+   ],
+   "anoinicio": "2026",
+   "duracion": 90,
+   "edad": "+13",
+   "idioma": "Castellano",
+   "compania": "",
+   "cartel_origen": "https://www.laescaleradejacob.es/uploads/eventos/images/aa_1797358317.jpg",
+   "fuente": "https://www.laescaleradejacob.es/cartelera/radio-liquen/",
+   "equipo": [
+    {
+     "nombre": "Laura Reviejo",
+     "dep": "Dirección"
+    },
+    {
+     "nombre": "Mar Gimeno",
+     "dep": "Dramaturgia"
+    },
+    {
+     "nombre": "Lucía María",
+     "dep": "Dramaturgia"
+    },
+    {
+     "nombre": "Mar Gimeno",
+     "dep": "Interpretación"
+    },
+    {
+     "nombre": "Lucía María",
+     "dep": "Interpretación"
+    }
+   ],
+   "funciones": [
+    {
+     "fecha": "2027-02-03",
+     "hora": "19:00",
+     "sala": "La Escalera de Jacob",
+     "ciudad": "Madrid",
+     "entradas": "https://www.laescaleradejacob.es/cartelera/radio-liquen/"
+    },
+    {
+     "fecha": "2027-02-10",
+     "hora": "19:00",
+     "sala": "La Escalera de Jacob",
+     "ciudad": "Madrid",
+     "entradas": "https://www.laescaleradejacob.es/cartelera/radio-liquen/"
+    },
+    {
+     "fecha": "2027-02-17",
+     "hora": "19:00",
+     "sala": "La Escalera de Jacob",
+     "ciudad": "Madrid",
+     "entradas": "https://www.laescaleradejacob.es/cartelera/radio-liquen/"
+    },
+    {
+     "fecha": "2027-02-24",
+     "hora": "19:00",
+     "sala": "La Escalera de Jacob",
+     "ciudad": "Madrid",
+     "entradas": "https://www.laescaleradejacob.es/cartelera/radio-liquen/"
+    }
+   ]
+  },
+  {
+   "titulo": "Un día de mierda",
+   "sinopsis": "Sara Taras ha hecho todo lo que le dijeron para ser feliz y no le ha funcionado. Tras el baby shower de su mejor amiga, su vida se desmorona en una cadena de desgracias muy divertidas. Monólogo cómico.",
+   "categoria": [
+    "Comedia",
+    "Monólogo"
+   ],
+   "anoinicio": "2026",
+   "duracion": 60,
+   "edad": "+16",
+   "idioma": "Castellano",
+   "compania": "Malkoa Teatro",
+   "cartel_origen": "https://www.laescaleradejacob.es/uploads/eventos/images/mierda-portada_1782913504.jpg",
+   "fuente": "https://www.laescaleradejacob.es/cartelera/un-dia-de-mierda/",
+   "equipo": [
+    {
+     "nombre": "María Simón",
+     "dep": "Dirección"
+    },
+    {
+     "nombre": "Casaris Paz",
+     "dep": "Interpretación"
+    }
+   ],
+   "funciones": [
+    {
+     "fecha": "2027-01-02",
+     "hora": "19:30",
+     "sala": "La Escalera de Jacob",
+     "ciudad": "Madrid",
+     "entradas": "https://www.laescaleradejacob.es/cartelera/un-dia-de-mierda/"
+    }
+   ]
+  },
+  {
+   "titulo": "Soy una persona horrible",
+   "sinopsis": "Eva tiene cuarenta años, vive otra vez con su madre y se comporta como una adolescente. Una actriz sola da vida a todos los personajes de esta comedia con mucho drama dentro.",
+   "categoria": [
+    "Comedia",
+    "Monólogo"
+   ],
+   "anoinicio": "2024",
+   "duracion": 70,
+   "edad": "+16",
+   "idioma": "Castellano",
+   "compania": "",
+   "cartel_origen": "https://www.laescaleradejacob.es/uploads/eventos/images/portada-4_1727880651.jpg",
+   "fuente": "https://www.laescaleradejacob.es/cartelera/soy-una-persona-horrible/",
+   "equipo": [
+    {
+     "nombre": "Sara González",
+     "dep": "Interpretación"
+    }
+   ],
+   "funciones": [
+    {
+     "fecha": "2027-01-02",
+     "hora": "21:00",
+     "sala": "La Escalera de Jacob",
+     "ciudad": "Madrid",
+     "entradas": "https://www.laescaleradejacob.es/cartelera/soy-una-persona-horrible/"
+    },
+    {
+     "fecha": "2027-01-05",
+     "hora": "21:00",
+     "sala": "La Escalera de Jacob",
+     "ciudad": "Madrid",
+     "entradas": "https://www.laescaleradejacob.es/cartelera/soy-una-persona-horrible/"
+    },
+    {
+     "fecha": "2027-01-08",
+     "hora": "19:30",
+     "sala": "La Escalera de Jacob",
+     "ciudad": "Madrid",
+     "entradas": "https://www.laescaleradejacob.es/cartelera/soy-una-persona-horrible/"
+    }
+   ]
+  },
+  {
+   "titulo": "Hormonada 2.0",
+   "sinopsis": "Comedia sobre las hormonas y el cóctel emocional de una mujer de hoy: amor, rabia, ternura y lágrimas, con el público como testigo y cómplice.",
+   "categoria": [
+    "Comedia",
+    "Monólogo"
+   ],
+   "anoinicio": "2026",
+   "duracion": 60,
+   "edad": "+14",
+   "idioma": "Castellano",
+   "compania": "",
+   "cartel_origen": "https://www.laescaleradejacob.es/uploads/eventos/images/hormona-web_1789572762.jpg",
+   "fuente": "https://www.laescaleradejacob.es/cartelera/hormonada-20/",
+   "equipo": [
+    {
+     "nombre": "María Simón",
+     "dep": "Dirección"
+    },
+    {
+     "nombre": "Gerard Clúa",
+     "dep": "Dirección"
+    },
+    {
+     "nombre": "Gerard Clúa",
+     "dep": "Dramaturgia"
+    },
+    {
+     "nombre": "Sara Cardona",
+     "dep": "Dramaturgia"
+    },
+    {
+     "nombre": "Sara Cardona",
+     "dep": "Interpretación"
+    }
+   ],
+   "funciones": [
+    {
+     "fecha": "2027-01-03",
+     "hora": "19:30",
+     "sala": "La Escalera de Jacob",
+     "ciudad": "Madrid",
+     "entradas": "https://www.laescaleradejacob.es/cartelera/hormonada-20/"
+    },
+    {
+     "fecha": "2027-01-16",
+     "hora": "21:00",
+     "sala": "La Escalera de Jacob",
+     "ciudad": "Madrid",
+     "entradas": "https://www.laescaleradejacob.es/cartelera/hormonada-20/"
+    }
+   ]
+  },
+  {
+   "titulo": "Corazón en rebajas",
+   "sinopsis": "Sol atiende una tienda de amores de segunda mano y rebajas sentimentales, donde ningún corazón viene sin taras. Comedia que mezcla humor y ternura.",
+   "categoria": [
+    "Comedia",
+    "Monólogo"
+   ],
+   "anoinicio": "2025",
+   "duracion": 60,
+   "edad": "+13",
+   "idioma": "Castellano",
+   "compania": "Martelache",
+   "cartel_origen": "https://www.laescaleradejacob.es/uploads/eventos/images/cor_1745331774.jpg",
+   "fuente": "https://www.laescaleradejacob.es/cartelera/corazon-en-rebajas/",
+   "equipo": [
+    {
+     "nombre": "Chema Rodríguez-Calderón",
+     "dep": "Dirección"
+    },
+    {
+     "nombre": "Gerard Clúa",
+     "dep": "Dirección"
+    },
+    {
+     "nombre": "Chema Rodríguez-Calderón",
+     "dep": "Dramaturgia"
+    },
+    {
+     "nombre": "Gerard Clúa",
+     "dep": "Dramaturgia"
+    },
+    {
+     "nombre": "Laura Alcocer",
+     "dep": "Interpretación"
+    }
+   ],
+   "funciones": [
+    {
+     "fecha": "2027-01-08",
+     "hora": "21:00",
+     "sala": "La Escalera de Jacob",
+     "ciudad": "Madrid",
+     "entradas": "https://www.laescaleradejacob.es/cartelera/corazon-en-rebajas/"
+    },
+    {
+     "fecha": "2027-01-15",
+     "hora": "21:00",
+     "sala": "La Escalera de Jacob",
+     "ciudad": "Madrid",
+     "entradas": "https://www.laescaleradejacob.es/cartelera/corazon-en-rebajas/"
+    },
+    {
+     "fecha": "2027-01-22",
+     "hora": "21:00",
+     "sala": "La Escalera de Jacob",
+     "ciudad": "Madrid",
+     "entradas": "https://www.laescaleradejacob.es/cartelera/corazon-en-rebajas/"
+    },
+    {
+     "fecha": "2027-01-29",
+     "hora": "21:00",
+     "sala": "La Escalera de Jacob",
+     "ciudad": "Madrid",
+     "entradas": "https://www.laescaleradejacob.es/cartelera/corazon-en-rebajas/"
+    }
+   ]
+  },
+  {
+   "titulo": "After Kiki",
+   "sinopsis": "Raúl y Begoña, amigos desde niños, comparten un descuido en un after y nueve meses después van a ser padres. Comedia romántica y gamberra sobre formar una familia sin tener nada en común.",
+   "categoria": [
+    "Comedia"
+   ],
+   "anoinicio": "2024",
+   "duracion": 60,
+   "edad": "+16",
+   "idioma": "Castellano",
+   "compania": "Malkoa Teatro",
+   "cartel_origen": "https://www.laescaleradejacob.es/uploads/eventos/images/portada-web-1_1709904317.jpg",
+   "fuente": "https://www.laescaleradejacob.es/cartelera/after-kiki/",
+   "equipo": [
+    {
+     "nombre": "María Simón",
+     "dep": "Dirección"
+    },
+    {
+     "nombre": "Casaris Paz",
+     "dep": "Interpretación"
+    },
+    {
+     "nombre": "Jorge Alvariñas",
+     "dep": "Interpretación"
+    }
+   ],
+   "funciones": [
+    {
+     "fecha": "2027-01-09",
+     "hora": "19:30",
+     "sala": "La Escalera de Jacob",
+     "ciudad": "Madrid",
+     "entradas": "https://www.laescaleradejacob.es/cartelera/after-kiki/"
+    },
+    {
+     "fecha": "2027-01-16",
+     "hora": "19:30",
+     "sala": "La Escalera de Jacob",
+     "ciudad": "Madrid",
+     "entradas": "https://www.laescaleradejacob.es/cartelera/after-kiki/"
+    },
+    {
+     "fecha": "2027-01-23",
+     "hora": "19:30",
+     "sala": "La Escalera de Jacob",
+     "ciudad": "Madrid",
+     "entradas": "https://www.laescaleradejacob.es/cartelera/after-kiki/"
+    },
+    {
+     "fecha": "2027-01-30",
+     "hora": "19:30",
+     "sala": "La Escalera de Jacob",
+     "ciudad": "Madrid",
+     "entradas": "https://www.laescaleradejacob.es/cartelera/after-kiki/"
+    }
+   ]
+  },
+  {
+   "titulo": "Miss Desgracias",
+   "sinopsis": "María Simón cierra su trilogía cómica convirtiendo el escenario en un confesionario: el público aporta sus secretos sexuales y ella improvisa a partir de ellos.",
+   "categoria": [
+    "Comedia",
+    "Monólogo"
+   ],
+   "anoinicio": "2026",
+   "duracion": 60,
+   "edad": "+16",
+   "idioma": "Castellano",
+   "compania": "",
+   "cartel_origen": "https://www.laescaleradejacob.es/uploads/eventos/images/web1_1772182931.jpg",
+   "fuente": "https://www.laescaleradejacob.es/cartelera/miss-desgracias/",
+   "equipo": [
+    {
+     "nombre": "Gerard Clúa",
+     "dep": "Dirección"
+    },
+    {
+     "nombre": "María Simón",
+     "dep": "Dramaturgia"
+    },
+    {
+     "nombre": "Gerard Clúa",
+     "dep": "Dramaturgia"
+    },
+    {
+     "nombre": "María Simón",
+     "dep": "Interpretación"
+    }
+   ],
+   "funciones": [
+    {
+     "fecha": "2027-01-09",
+     "hora": "21:00",
+     "sala": "La Escalera de Jacob",
+     "ciudad": "Madrid",
+     "entradas": "https://www.laescaleradejacob.es/cartelera/miss-desgracias/"
+    },
+    {
+     "fecha": "2027-01-30",
+     "hora": "21:00",
+     "sala": "La Escalera de Jacob",
+     "ciudad": "Madrid",
+     "entradas": "https://www.laescaleradejacob.es/cartelera/miss-desgracias/"
+    }
+   ]
+  },
+  {
+   "titulo": "Yipiti",
+   "sinopsis": "Tres inteligencias artificiales se esconden en un baño para hablar de sus usuarios mientras duermen. Comedia ácida sobre una generación que siguió el manual y descubrió que había caducado.",
+   "categoria": [
+    "Comedia"
+   ],
+   "anoinicio": "2026",
+   "duracion": 60,
+   "edad": "+13",
+   "idioma": "Castellano",
+   "compania": "",
+   "cartel_origen": "https://www.laescaleradejacob.es/uploads/eventos/images/yipi-web-buena_1792514632.jpg",
+   "fuente": "https://www.laescaleradejacob.es/cartelera/yipiti/",
+   "equipo": [
+    {
+     "nombre": "Ana Gabriela Manzano",
+     "dep": "Interpretación"
+    },
+    {
+     "nombre": "Carmen Garvín",
+     "dep": "Interpretación"
+    },
+    {
+     "nombre": "Miriam Basanta",
+     "dep": "Interpretación"
+    }
+   ],
+   "funciones": [
+    {
+     "fecha": "2027-01-09",
+     "hora": "22:30",
+     "sala": "La Escalera de Jacob",
+     "ciudad": "Madrid",
+     "entradas": "https://www.laescaleradejacob.es/cartelera/yipiti/"
+    },
+    {
+     "fecha": "2027-01-16",
+     "hora": "22:30",
+     "sala": "La Escalera de Jacob",
+     "ciudad": "Madrid",
+     "entradas": "https://www.laescaleradejacob.es/cartelera/yipiti/"
+    },
+    {
+     "fecha": "2027-01-23",
+     "hora": "22:30",
+     "sala": "La Escalera de Jacob",
+     "ciudad": "Madrid",
+     "entradas": "https://www.laescaleradejacob.es/cartelera/yipiti/"
+    },
+    {
+     "fecha": "2027-01-30",
+     "hora": "22:30",
+     "sala": "La Escalera de Jacob",
+     "ciudad": "Madrid",
+     "entradas": "https://www.laescaleradejacob.es/cartelera/yipiti/"
+    }
+   ]
+  },
+  {
+   "titulo": "Diván divino",
+   "sinopsis": "Una sesión de terapia que empieza como cualquier otra y acaba con dos fuerzas opuestas discutiendo el destino del mundo. Comedia dramática sobre el bien, el mal y la salud mental.",
+   "categoria": [
+    "Comedia",
+    "Drama"
+   ],
+   "anoinicio": "2026",
+   "duracion": 60,
+   "edad": "+13",
+   "idioma": "Castellano",
+   "compania": "",
+   "cartel_origen": "https://www.laescaleradejacob.es/uploads/eventos/images/divino_1789139962.jpg",
+   "fuente": "https://www.laescaleradejacob.es/cartelera/divan-divino/",
+   "equipo": [
+    {
+     "nombre": "Nuria de Luna",
+     "dep": "Dirección"
+    },
+    {
+     "nombre": "Patricia Domínguez",
+     "dep": "Coreografía"
+    },
+    {
+     "nombre": "Samuel Padilla",
+     "dep": "Dramaturgia"
+    },
+    {
+     "nombre": "Samuel Padilla",
+     "dep": "Interpretación"
+    },
+    {
+     "nombre": "Lluna Issa Casterà",
+     "dep": "Interpretación"
+    }
+   ],
+   "funciones": [
+    {
+     "fecha": "2027-01-10",
+     "hora": "19:30",
+     "sala": "La Escalera de Jacob",
+     "ciudad": "Madrid",
+     "entradas": "https://www.laescaleradejacob.es/cartelera/divan-divino/"
+    },
+    {
+     "fecha": "2027-01-17",
+     "hora": "19:30",
+     "sala": "La Escalera de Jacob",
+     "ciudad": "Madrid",
+     "entradas": "https://www.laescaleradejacob.es/cartelera/divan-divino/"
+    },
+    {
+     "fecha": "2027-01-24",
+     "hora": "19:30",
+     "sala": "La Escalera de Jacob",
+     "ciudad": "Madrid",
+     "entradas": "https://www.laescaleradejacob.es/cartelera/divan-divino/"
+    },
+    {
+     "fecha": "2027-01-31",
+     "hora": "19:30",
+     "sala": "La Escalera de Jacob",
+     "ciudad": "Madrid",
+     "entradas": "https://www.laescaleradejacob.es/cartelera/divan-divino/"
+    }
+   ]
+  },
+  {
+   "titulo": "Checkpoint Charlie",
+   "sinopsis": "Berlín, octubre de 1961. Jürgen, soldado de la Alemania Oriental, solo quiere acabar su turno y cenar con Sabine, pero un diplomático estadounidense que se niega a identificarse pone el mundo al borde de la guerra.",
+   "categoria": [
+    "Comedia"
+   ],
+   "anoinicio": "2026",
+   "duracion": 60,
+   "edad": "+16",
+   "idioma": "Castellano",
+   "compania": "",
+   "cartel_origen": "https://www.laescaleradejacob.es/uploads/eventos/images/chek-point-web_1789400589.jpg",
+   "fuente": "https://www.laescaleradejacob.es/cartelera/checkpoint-charlie/",
+   "equipo": [
+    {
+     "nombre": "Alba Quiñones",
+     "dep": "Interpretación"
+    },
+    {
+     "nombre": "José Urzáiz",
+     "dep": "Interpretación"
+    }
+   ],
+   "funciones": [
+    {
+     "fecha": "2027-01-13",
+     "hora": "19:30",
+     "sala": "La Escalera de Jacob",
+     "ciudad": "Madrid",
+     "entradas": "https://www.laescaleradejacob.es/cartelera/checkpoint-charlie/"
+    },
+    {
+     "fecha": "2027-01-27",
+     "hora": "19:30",
+     "sala": "La Escalera de Jacob",
+     "ciudad": "Madrid",
+     "entradas": "https://www.laescaleradejacob.es/cartelera/checkpoint-charlie/"
+    }
+   ]
+  },
+  {
+   "titulo": "Cuentos del fin del mundo",
+   "sinopsis": "Flavio decide apostatar en la parroquia de su infancia sin imaginar que esa pequeña decisión desequilibrará la realidad. Comedia de escenas cada vez más delirantes sobre grandes dilemas existenciales.",
+   "categoria": [
+    "Comedia"
+   ],
+   "anoinicio": "2026",
+   "duracion": 60,
+   "edad": "+13",
+   "idioma": "Castellano",
+   "compania": "Notetanto Producciones",
+   "cartel_origen": "https://www.laescaleradejacob.es/uploads/eventos/images/cuentos-1-web_1793120959.jpg",
+   "fuente": "https://www.laescaleradejacob.es/cartelera/cuentos-del-fin-del-mundo/",
+   "equipo": [
+    {
+     "nombre": "Alejandra Arias",
+     "dep": "Dirección"
+    },
+    {
+     "nombre": "Teresa Ponce de León",
+     "dep": "Dirección"
+    },
+    {
+     "nombre": "Jaime Páramo",
+     "dep": "Dirección"
+    },
+    {
+     "nombre": "Miguel Carbajo",
+     "dep": "Dirección"
+    },
+    {
+     "nombre": "Miguel Carbajo",
+     "dep": "Dramaturgia"
+    },
+    {
+     "nombre": "Alejandra Arias",
+     "dep": "Interpretación"
+    },
+    {
+     "nombre": "Teresa Ponce de León",
+     "dep": "Interpretación"
+    },
+    {
+     "nombre": "Jaime Páramo",
+     "dep": "Interpretación"
+    },
+    {
+     "nombre": "Miguel Carbajo",
+     "dep": "Interpretación"
+    }
+   ],
+   "funciones": [
+    {
+     "fecha": "2027-01-14",
+     "hora": "19:30",
+     "sala": "La Escalera de Jacob",
+     "ciudad": "Madrid",
+     "entradas": "https://www.laescaleradejacob.es/cartelera/cuentos-del-fin-del-mundo/"
+    },
+    {
+     "fecha": "2027-01-28",
+     "hora": "19:30",
+     "sala": "La Escalera de Jacob",
+     "ciudad": "Madrid",
+     "entradas": "https://www.laescaleradejacob.es/cartelera/cuentos-del-fin-del-mundo/"
+    }
+   ]
+  },
+  {
+   "titulo": "Todxs nos vamos a morir",
+   "sinopsis": "La muerte de su vecina deja a Ana una noche en vela preguntándose si vive la vida que quiere. Comedia existencial sobre el amor, la soledad y dejarlo todo para después.",
+   "categoria": [
+    "Comedia",
+    "Monólogo"
+   ],
+   "anoinicio": "2026",
+   "duracion": 80,
+   "edad": "+12",
+   "idioma": "Castellano",
+   "compania": "",
+   "cartel_origen": "https://www.laescaleradejacob.es/uploads/eventos/images/web_1788531722.jpg",
+   "fuente": "https://www.laescaleradejacob.es/cartelera/todxs-nos-vamos-a-morir/",
+   "equipo": [
+    {
+     "nombre": "Emma Demar",
+     "dep": "Dirección"
+    },
+    {
+     "nombre": "Emma Demar",
+     "dep": "Dramaturgia"
+    },
+    {
+     "nombre": "Noelia Marló",
+     "dep": "Interpretación"
+    }
+   ],
+   "funciones": [
+    {
+     "fecha": "2027-01-15",
+     "hora": "19:00",
+     "sala": "La Escalera de Jacob",
+     "ciudad": "Madrid",
+     "entradas": "https://www.laescaleradejacob.es/cartelera/todxs-nos-vamos-a-morir/"
+    },
+    {
+     "fecha": "2027-01-22",
+     "hora": "19:00",
+     "sala": "La Escalera de Jacob",
+     "ciudad": "Madrid",
+     "entradas": "https://www.laescaleradejacob.es/cartelera/todxs-nos-vamos-a-morir/"
+    },
+    {
+     "fecha": "2027-01-29",
+     "hora": "19:00",
+     "sala": "La Escalera de Jacob",
+     "ciudad": "Madrid",
+     "entradas": "https://www.laescaleradejacob.es/cartelera/todxs-nos-vamos-a-morir/"
+    }
+   ]
+  },
+  {
+   "titulo": "Sex o no sex",
+   "sinopsis": "Monólogo cómico de María Simón sobre la sexualidad a partir de sus propias vivencias. Segunda parte de su trilogía, tras Putos 30.",
+   "categoria": [
+    "Comedia",
+    "Monólogo"
+   ],
+   "anoinicio": "2023",
+   "duracion": 60,
+   "edad": "+16",
+   "idioma": "Castellano",
+   "compania": "Malkoa Teatro",
+   "cartel_origen": "https://www.laescaleradejacob.es/uploads/eventos/images/sex-o-no-sex_1690909624.jpg",
+   "fuente": "https://www.laescaleradejacob.es/cartelera/sex-o-no-sex/",
+   "equipo": [
+    {
+     "nombre": "Gerard Clúa",
+     "dep": "Dirección"
+    },
+    {
+     "nombre": "María Simón",
+     "dep": "Interpretación"
+    }
+   ],
+   "funciones": [
+    {
+     "fecha": "2027-01-23",
+     "hora": "21:00",
+     "sala": "La Escalera de Jacob",
+     "ciudad": "Madrid",
+     "entradas": "https://www.laescaleradejacob.es/cartelera/sex-o-no-sex/"
+    }
+   ]
+  },
+  {
+   "titulo": "La cocina de Improcafé",
+   "sinopsis": "Un concurso de cocina improvisado: el alumnado de Improcafé crea escenas en el momento a partir de los «ingredientes» que propone el público.",
+   "categoria": [
+    "Impro"
+   ],
+   "anoinicio": "2026",
+   "duracion": 55,
+   "edad": "+12",
+   "idioma": "Castellano",
+   "compania": "Improcafé",
+   "cartel_origen": "https://www.laescaleradejacob.es/uploads/eventos/images/la-cocina-de-la-impro-10_1787570192.jpg",
+   "fuente": "https://www.laescaleradejacob.es/cartelera/la-cocina-de-improcafe/",
+   "equipo": [],
+   "funciones": [
+    {
+     "fecha": "2027-01-03",
+     "hora": "14:00",
+     "sala": "La Escalera de Jacob",
+     "ciudad": "Madrid",
+     "entradas": "https://www.laescaleradejacob.es/cartelera/la-cocina-de-improcafe/"
+    },
+    {
+     "fecha": "2027-01-10",
+     "hora": "14:00",
+     "sala": "La Escalera de Jacob",
+     "ciudad": "Madrid",
+     "entradas": "https://www.laescaleradejacob.es/cartelera/la-cocina-de-improcafe/"
+    },
+    {
+     "fecha": "2027-01-17",
+     "hora": "14:00",
+     "sala": "La Escalera de Jacob",
+     "ciudad": "Madrid",
+     "entradas": "https://www.laescaleradejacob.es/cartelera/la-cocina-de-improcafe/"
+    },
+    {
+     "fecha": "2027-01-24",
+     "hora": "14:00",
+     "sala": "La Escalera de Jacob",
+     "ciudad": "Madrid",
+     "entradas": "https://www.laescaleradejacob.es/cartelera/la-cocina-de-improcafe/"
+    },
+    {
+     "fecha": "2027-01-31",
+     "hora": "14:00",
+     "sala": "La Escalera de Jacob",
+     "ciudad": "Madrid",
+     "entradas": "https://www.laescaleradejacob.es/cartelera/la-cocina-de-improcafe/"
+    }
+   ]
+  },
+  {
+   "titulo": "Improcafé Show",
+   "sinopsis": "Tres camareros hartos de la rutina se toman un descanso para preparar cafés muy especiales a partir de los pedidos del público: historias improvisadas, absurdas y sorprendentes.",
+   "categoria": [
+    "Impro"
+   ],
+   "anoinicio": "2023",
+   "duracion": 60,
+   "edad": "+13",
+   "idioma": "Castellano",
+   "compania": "Improcafé",
+   "cartel_origen": "https://www.laescaleradejacob.es/uploads/eventos/images/improcafe_1691511572.jpg",
+   "fuente": "https://www.laescaleradejacob.es/cartelera/improcafe-show/",
+   "equipo": [
+    {
+     "nombre": "Teban Arroyo",
+     "dep": "Interpretación"
+    },
+    {
+     "nombre": "Fran Cano",
+     "dep": "Interpretación"
+    },
+    {
+     "nombre": "Noel León",
+     "dep": "Interpretación"
+    },
+    {
+     "nombre": "Jorge López",
+     "dep": "Interpretación"
+    },
+    {
+     "nombre": "Javi Palomino",
+     "dep": "Interpretación"
+    },
+    {
+     "nombre": "Isa Aulló",
+     "dep": "Interpretación"
+    },
+    {
+     "nombre": "Noneh Herrero",
+     "dep": "Interpretación"
+    },
+    {
+     "nombre": "María Márquez",
+     "dep": "Interpretación"
+    },
+    {
+     "nombre": "Pablo Acevedo",
+     "dep": "Interpretación"
+    }
+   ],
+   "funciones": [
+    {
+     "fecha": "2027-01-07",
+     "hora": "21:15",
+     "sala": "La Escalera de Jacob",
+     "ciudad": "Madrid",
+     "entradas": "https://www.laescaleradejacob.es/cartelera/improcafe-show/"
+    },
+    {
+     "fecha": "2027-01-14",
+     "hora": "21:15",
+     "sala": "La Escalera de Jacob",
+     "ciudad": "Madrid",
+     "entradas": "https://www.laescaleradejacob.es/cartelera/improcafe-show/"
+    },
+    {
+     "fecha": "2027-01-21",
+     "hora": "21:15",
+     "sala": "La Escalera de Jacob",
+     "ciudad": "Madrid",
+     "entradas": "https://www.laescaleradejacob.es/cartelera/improcafe-show/"
+    },
+    {
+     "fecha": "2027-01-28",
+     "hora": "21:15",
+     "sala": "La Escalera de Jacob",
+     "ciudad": "Madrid",
+     "entradas": "https://www.laescaleradejacob.es/cartelera/improcafe-show/"
+    }
+   ]
+  },
+  {
+   "titulo": "Cuando seamos viejas",
+   "sinopsis": "Formato de improvisación sobre la amistad a lo largo del tiempo: tres actrices construyen, con escenas fragmentadas y oníricas, un mosaico de recuerdos, rupturas y silencios.",
+   "categoria": [
+    "Impro"
+   ],
+   "anoinicio": "2026",
+   "duracion": 60,
+   "edad": "+13",
+   "idioma": "Castellano",
+   "compania": "",
+   "cartel_origen": "https://www.laescaleradejacob.es/uploads/eventos/images/web-portada-viejas_1795632538.jpg",
+   "fuente": "https://www.laescaleradejacob.es/cartelera/cuando-seamos-viejas/",
+   "equipo": [
+    {
+     "nombre": "Patricia Torres",
+     "dep": "Interpretación"
+    },
+    {
+     "nombre": "Feña Ortalli",
+     "dep": "Interpretación"
+    }
+   ],
+   "funciones": [
+    {
+     "fecha": "2027-01-09",
+     "hora": "14:00",
+     "sala": "La Escalera de Jacob",
+     "ciudad": "Madrid",
+     "entradas": "https://www.laescaleradejacob.es/cartelera/cuando-seamos-viejas/"
+    },
+    {
+     "fecha": "2027-01-23",
+     "hora": "14:00",
+     "sala": "La Escalera de Jacob",
+     "ciudad": "Madrid",
+     "entradas": "https://www.laescaleradejacob.es/cartelera/cuando-seamos-viejas/"
+    }
+   ]
+  },
+  {
+   "titulo": "SoloS",
+   "sinopsis": "Dos improvisadores y un público que lo decide todo: propone los temas, saca los juegos de una caja y lanza retos por sorpresa. Cada función es distinta.",
+   "categoria": [
+    "Impro",
+    "Comedia"
+   ],
+   "anoinicio": "2026",
+   "duracion": 60,
+   "edad": "+13",
+   "idioma": "Castellano",
+   "compania": "",
+   "cartel_origen": "https://www.laescaleradejacob.es/uploads/eventos/images/web-1-port_1792763814.jpg",
+   "fuente": "https://www.laescaleradejacob.es/cartelera/solos/",
+   "equipo": [
+    {
+     "nombre": "Laura Castro",
+     "dep": "Interpretación"
+    },
+    {
+     "nombre": "Javier Torralba",
+     "dep": "Interpretación"
+    }
+   ],
+   "funciones": [
+    {
+     "fecha": "2027-01-12",
+     "hora": "21:15",
+     "sala": "La Escalera de Jacob",
+     "ciudad": "Madrid",
+     "entradas": "https://www.laescaleradejacob.es/cartelera/solos/"
+    },
+    {
+     "fecha": "2027-01-19",
+     "hora": "21:00",
+     "sala": "La Escalera de Jacob",
+     "ciudad": "Madrid",
+     "entradas": "https://www.laescaleradejacob.es/cartelera/solos/"
+    },
+    {
+     "fecha": "2027-01-26",
+     "hora": "21:00",
+     "sala": "La Escalera de Jacob",
+     "ciudad": "Madrid",
+     "entradas": "https://www.laescaleradejacob.es/cartelera/solos/"
+    }
+   ]
+  },
+  {
+   "titulo": "Microdanzas 4.0",
+   "sinopsis": "El formato del microteatro llevado a la danza: cinco piezas de diez minutos de contemporáneo, jazz, flamenco, claqué y urban, con coloquio al final.",
+   "categoria": [
+    "Danza"
+   ],
+   "anoinicio": "2024",
+   "duracion": 60,
+   "edad": "+16",
+   "idioma": "Castellano",
+   "compania": "Flamante Danza",
+   "cartel_origen": "https://www.laescaleradejacob.es/uploads/eventos/images/ortada-web_1706723719.jpg",
+   "fuente": "https://www.laescaleradejacob.es/cartelera/microdanzas-40/",
+   "equipo": [
+    {
+     "nombre": "Sabrina Rojas",
+     "dep": "Dirección"
+    },
+    {
+     "nombre": "Claudia León",
+     "dep": "Interpretación"
+    },
+    {
+     "nombre": "Dahiana Betancourt",
+     "dep": "Interpretación"
+    },
+    {
+     "nombre": "Sofia Barbieri",
+     "dep": "Interpretación"
+    },
+    {
+     "nombre": "Mathi Lachama",
+     "dep": "Interpretación"
+    },
+    {
+     "nombre": "Semilla",
+     "dep": "Interpretación"
+    },
+    {
+     "nombre": "Bo",
+     "dep": "Interpretación"
+    },
+    {
+     "nombre": "Celia Cabezas",
+     "dep": "Interpretación"
+    },
+    {
+     "nombre": "Maite Felipe",
+     "dep": "Interpretación"
+    },
+    {
+     "nombre": "Martín Barriuso",
+     "dep": "Interpretación"
+    }
+   ],
+   "funciones": [
+    {
+     "fecha": "2027-01-13",
+     "hora": "21:00",
+     "sala": "La Escalera de Jacob",
+     "ciudad": "Madrid",
+     "entradas": "https://www.laescaleradejacob.es/cartelera/microdanzas-40/"
+    },
+    {
+     "fecha": "2027-01-20",
+     "hora": "21:00",
+     "sala": "La Escalera de Jacob",
+     "ciudad": "Madrid",
+     "entradas": "https://www.laescaleradejacob.es/cartelera/microdanzas-40/"
+    },
+    {
+     "fecha": "2027-01-27",
+     "hora": "21:00",
+     "sala": "La Escalera de Jacob",
+     "ciudad": "Madrid",
+     "entradas": "https://www.laescaleradejacob.es/cartelera/microdanzas-40/"
+    }
+   ]
+  }
+ ]
+}

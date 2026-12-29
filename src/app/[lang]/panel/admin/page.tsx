@@ -90,7 +90,8 @@ function Admin({ user }: { user: User }) {
 
   return (
     <main className="wrap section" style={{ maxWidth: 1100 }}>
-      <h1 className="h1" style={{ fontSize: 44, marginBottom: 24 }}>{t("Administración")}</h1>
+      <h1 className="h1" style={{ fontSize: 44, marginBottom: 12 }}>{t("Administración")}</h1>
+      <p style={{ marginBottom: 24 }}><Link href="/panel/admin/importar" className="btn">Importar obras de una sala</Link></p>
       <div role="tablist" aria-label={t("Tipo de solicitud")} className="tabs" style={{ marginBottom: 24 }}>
         {tabs.map((tb) => <button key={tb.k} type="button" role="tab" className="tab" aria-selected={tab === tb.k} onClick={() => setTab(tb.k)}>{t(tb.l)} {tb.n !== null ? <span style={{ opacity: .7 }}>{tb.n}</span> : null}</button>)}
       </div>
