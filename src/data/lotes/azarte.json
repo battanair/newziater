@@ -1,0 +1,341 @@
+{
+ "nombre": "Sala AZarte · enero–marzo 2027",
+ "sala": {
+  "nombre": "Sala AZarte",
+  "ciudad": "Madrid",
+  "direccion": "C/ San Marcos, 19, 28004 Madrid",
+  "web": "https://azarte.com",
+  "aforo": 0,
+  "descripcion": "Espacio de creación, formación y exhibición en Chueca, abierto en 2010. Tiene sala de teatro con programación estable, salas de ensayo y escuela de interpretación."
+ },
+ "obras": [
+  {
+   "titulo": "Laponia",
+   "sinopsis": "Europa, 2030. El cambio climático vuelve inhabitables las islas y la Unión Europea ofrece una nueva vida en Laponia a quien acepte no volver. Enrique deja Lanzarote con su joven mujer y sus hijos mellizos rumbo a un pueblo remoto famoso por sus luces extrañas y sus desapariciones.",
+   "categoria": [
+    "Teatro",
+    "Drama"
+   ],
+   "anoinicio": "2026",
+   "duracion": 0,
+   "edad": "",
+   "idioma": "Castellano",
+   "compania": "Bearesteatro",
+   "cartel_origen": "https://azarte.com/wp-content/uploads/2026/09/LAPONIA-CARTEL-Enero-733x1024.jpg",
+   "fuente": "https://azarte.com/laponia/",
+   "equipo": [
+    {
+     "nombre": "Diego Beares",
+     "dep": "Dirección"
+    },
+    {
+     "nombre": "Diego Beares",
+     "dep": "Dramaturgia"
+    },
+    {
+     "nombre": "Sergio Aguayo",
+     "dep": "Interpretación"
+    },
+    {
+     "nombre": "Miguel Burgos",
+     "dep": "Interpretación"
+    },
+    {
+     "nombre": "Bosco Borissov",
+     "dep": "Interpretación"
+    },
+    {
+     "nombre": "Álvaro Márquez",
+     "dep": "Interpretación"
+    },
+    {
+     "nombre": "Carla Ortigosa",
+     "dep": "Interpretación"
+    },
+    {
+     "nombre": "Andrés Montibeller",
+     "dep": "Vestuario"
+    }
+   ],
+   "funciones": [
+    {
+     "fecha": "2027-01-10",
+     "hora": "19:00",
+     "sala": "Sala AZarte",
+     "ciudad": "Madrid",
+     "entradas": "https://azarte.com/laponia/"
+    },
+    {
+     "fecha": "2027-01-17",
+     "hora": "19:00",
+     "sala": "Sala AZarte",
+     "ciudad": "Madrid",
+     "entradas": "https://azarte.com/laponia/"
+    },
+    {
+     "fecha": "2027-01-24",
+     "hora": "19:00",
+     "sala": "Sala AZarte",
+     "ciudad": "Madrid",
+     "entradas": "https://azarte.com/laponia/"
+    },
+    {
+     "fecha": "2027-01-31",
+     "hora": "19:00",
+     "sala": "Sala AZarte",
+     "ciudad": "Madrid",
+     "entradas": "https://azarte.com/laponia/"
+    }
+   ]
+  },
+  {
+   "titulo": "Excitados",
+   "sinopsis": "Un actor, una abogada y un psicólogo se quedan encerrados en un ascensor. Para pasar el rato juegan, y entre juego y juego salen a la luz secretos que demuestran que quizá no son tan desconocidos como creían.",
+   "categoria": [
+    "Comedia"
+   ],
+   "anoinicio": "2027",
+   "duracion": 60,
+   "edad": "",
+   "idioma": "Castellano",
+   "compania": "",
+   "cartel_origen": "https://azarte.com/wp-content/uploads/2026/11/CARTEL-EXCITADOS-683x1024.jpg",
+   "fuente": "https://azarte.com/excitados/",
+   "equipo": [
+    {
+     "nombre": "Dany Visiedo",
+     "dep": "Dirección"
+    },
+    {
+     "nombre": "Dany Visiedo",
+     "dep": "Dramaturgia"
+    },
+    {
+     "nombre": "Malole Jaraba",
+     "dep": "Interpretación",
+     "titulo": "Rebeca Villaverde"
+    },
+    {
+     "nombre": "Tiffani Guarch",
+     "dep": "Interpretación",
+     "titulo": "Rebeca Villaverde"
+    },
+    {
+     "nombre": "Juanjo Cazorla",
+     "dep": "Interpretación",
+     "titulo": "Reimundo González"
+    },
+    {
+     "nombre": "Dany Visiedo",
+     "dep": "Interpretación",
+     "titulo": "Roberto Aristegui"
+    }
+   ],
+   "funciones": [
+    {
+     "fecha": "2027-01-02",
+     "hora": "20:00",
+     "sala": "Sala AZarte",
+     "ciudad": "Madrid",
+     "entradas": "https://azarte.com/excitados/"
+    },
+    {
+     "fecha": "2027-01-09",
+     "hora": "20:00",
+     "sala": "Sala AZarte",
+     "ciudad": "Madrid",
+     "entradas": "https://azarte.com/excitados/"
+    },
+    {
+     "fecha": "2027-01-16",
+     "hora": "20:00",
+     "sala": "Sala AZarte",
+     "ciudad": "Madrid",
+     "entradas": "https://azarte.com/excitados/"
+    },
+    {
+     "fecha": "2027-01-23",
+     "hora": "20:00",
+     "sala": "Sala AZarte",
+     "ciudad": "Madrid",
+     "entradas": "https://azarte.com/excitados/"
+    },
+    {
+     "fecha": "2027-01-30",
+     "hora": "20:00",
+     "sala": "Sala AZarte",
+     "ciudad": "Madrid",
+     "entradas": "https://azarte.com/excitados/"
+    },
+    {
+     "fecha": "2027-02-06",
+     "hora": "20:00",
+     "sala": "Sala AZarte",
+     "ciudad": "Madrid",
+     "entradas": "https://azarte.com/excitados/"
+    },
+    {
+     "fecha": "2027-02-13",
+     "hora": "20:00",
+     "sala": "Sala AZarte",
+     "ciudad": "Madrid",
+     "entradas": "https://azarte.com/excitados/"
+    },
+    {
+     "fecha": "2027-02-20",
+     "hora": "20:00",
+     "sala": "Sala AZarte",
+     "ciudad": "Madrid",
+     "entradas": "https://azarte.com/excitados/"
+    },
+    {
+     "fecha": "2027-02-27",
+     "hora": "20:00",
+     "sala": "Sala AZarte",
+     "ciudad": "Madrid",
+     "entradas": "https://azarte.com/excitados/"
+    }
+   ]
+  },
+  {
+   "titulo": "Anorgásmica Naranjo",
+   "sinopsis": "Paula no consigue llegar al orgasmo: cada vez que está a punto, la voz de la Pantera de Figueres, su ídolo de la infancia, se pone a cantar en su cabeza. Comedia musical de pequeño formato sobre la anorgasmia y los mandatos del placer.",
+   "categoria": [
+    "Musical",
+    "Comedia"
+   ],
+   "anoinicio": "2027",
+   "duracion": 0,
+   "edad": "",
+   "idioma": "Castellano",
+   "compania": "",
+   "cartel_origen": "https://azarte.com/wp-content/uploads/2026/12/ANORGASMICA-NARANJO-2027-A3-724x1024.png",
+   "fuente": "https://azarte.com/anorgasmica-naranjo/",
+   "equipo": [
+    {
+     "nombre": "Pau Coya",
+     "dep": "Dirección"
+    },
+    {
+     "nombre": "Pau Coya",
+     "dep": "Dramaturgia"
+    },
+    {
+     "nombre": "María Marín",
+     "dep": "Dramaturgia"
+    },
+    {
+     "nombre": "María Marín",
+     "dep": "Interpretación"
+    },
+    {
+     "nombre": "Rebeca Del Fresno",
+     "dep": "Interpretación"
+    },
+    {
+     "nombre": "Ovidi Tamarit",
+     "dep": "Interpretación"
+    },
+    {
+     "nombre": "Pau Nieto",
+     "dep": "Vestuario"
+    }
+   ],
+   "funciones": [
+    {
+     "fecha": "2027-03-07",
+     "hora": "19:00",
+     "sala": "Sala AZarte",
+     "ciudad": "Madrid",
+     "entradas": "https://azarte.com/anorgasmica-naranjo/"
+    },
+    {
+     "fecha": "2027-03-14",
+     "hora": "19:00",
+     "sala": "Sala AZarte",
+     "ciudad": "Madrid",
+     "entradas": "https://azarte.com/anorgasmica-naranjo/"
+    },
+    {
+     "fecha": "2027-03-21",
+     "hora": "19:00",
+     "sala": "Sala AZarte",
+     "ciudad": "Madrid",
+     "entradas": "https://azarte.com/anorgasmica-naranjo/"
+    },
+    {
+     "fecha": "2027-03-28",
+     "hora": "19:00",
+     "sala": "Sala AZarte",
+     "ciudad": "Madrid",
+     "entradas": "https://azarte.com/anorgasmica-naranjo/"
+    }
+   ]
+  },
+  {
+   "titulo": "Radícula",
+   "sinopsis": "Leticia necesita a su madre, pero a su lado siempre acaba tensa y a la defensiva. Una historia de reencuentro y de perdón sobre las raíces y sobre lo que significa ser hija.",
+   "categoria": [
+    "Teatro",
+    "Drama"
+   ],
+   "anoinicio": "2027",
+   "duracion": 0,
+   "edad": "",
+   "idioma": "Castellano",
+   "compania": "Asociación La Perra",
+   "cartel_origen": "https://azarte.com/wp-content/uploads/2026/12/CARTEL-RADICULA-VERTICAL-A3.jpg",
+   "fuente": "https://azarte.com/radicula/",
+   "equipo": [
+    {
+     "nombre": "Rocío Garre",
+     "dep": "Dramaturgia"
+    },
+    {
+     "nombre": "Alegría Rodríguez",
+     "dep": "Dirección"
+    },
+    {
+     "nombre": "Agustín Mateo",
+     "dep": "Dirección",
+     "titulo": "Dirección de actrices"
+    },
+    {
+     "nombre": "Rocío Garre",
+     "dep": "Interpretación"
+    },
+    {
+     "nombre": "Lucía González",
+     "dep": "Interpretación"
+    },
+    {
+     "nombre": "Fabian Kaprolat",
+     "dep": "Fotografía"
+    }
+   ],
+   "funciones": [
+    {
+     "fecha": "2027-02-11",
+     "hora": "21:00",
+     "sala": "Sala AZarte",
+     "ciudad": "Madrid",
+     "entradas": "https://azarte.com/radicula/"
+    },
+    {
+     "fecha": "2027-02-18",
+     "hora": "21:00",
+     "sala": "Sala AZarte",
+     "ciudad": "Madrid",
+     "entradas": "https://azarte.com/radicula/"
+    },
+    {
+     "fecha": "2027-02-25",
+     "hora": "21:00",
+     "sala": "Sala AZarte",
+     "ciudad": "Madrid",
+     "entradas": "https://azarte.com/radicula/"
+    }
+   ]
+  }
+ ]
+}

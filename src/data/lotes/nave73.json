@@ -1,0 +1,473 @@
+{
+ "nombre": "Nave 73 · diciembre 2026–enero 2027",
+ "sala": {
+  "nombre": "Nave 73",
+  "ciudad": "Madrid",
+  "direccion": "C/ Palos de la Frontera, 5, 28012 Madrid",
+  "web": "https://nave73.es",
+  "aforo": 0,
+  "descripcion": "Sala alternativa de Arganzuela con escuela de teatro, espacio de ensayo y cafetería. Organiza el festival clasicOFF de teatro clásico experimental y la muestra Imparables de nuevos creadores."
+ },
+ "obras": [
+  {
+   "titulo": "La perra roja",
+   "sinopsis": "En la Europa en ruinas que deja la Gran Guerra, una perra vagabunda recorre una sociedad rota y se cruza con un soldado muerto y otras almas perdidas. Fábula poética y salvaje sobre las heridas de la guerra que siguen abiertas.",
+   "categoria": [
+    "Teatro",
+    "Drama"
+   ],
+   "anoinicio": "2026",
+   "duracion": 75,
+   "edad": "",
+   "idioma": "Castellano",
+   "compania": "Thëatro",
+   "cartel_origen": "https://nave73.es/wp-content/uploads/2026/10/LA-PERRA-ROJA.jpg",
+   "fuente": "https://nave73.es/la-perra-roja/",
+   "equipo": [
+    {
+     "nombre": "José Ramón Fernández",
+     "dep": "Dramaturgia"
+    },
+    {
+     "nombre": "Luis Alain Basadre Solana",
+     "dep": "Dirección"
+    },
+    {
+     "nombre": "María Resano Zuazu",
+     "dep": "Interpretación"
+    },
+    {
+     "nombre": "Jorge Abad",
+     "dep": "Interpretación"
+    },
+    {
+     "nombre": "Daniel Méndez",
+     "dep": "Interpretación"
+    },
+    {
+     "nombre": "Pablo Calmet",
+     "dep": "Iluminación"
+    },
+    {
+     "nombre": "Estíbaliz Urdiain",
+     "dep": "Escenografía"
+    },
+    {
+     "nombre": "Luis Alain Basadre Solana",
+     "dep": "Música"
+    },
+    {
+     "nombre": "Eugenia Echegaray",
+     "dep": "Ayudantía de dirección"
+    }
+   ],
+   "funciones": [
+    {
+     "fecha": "2026-12-19",
+     "hora": "19:00",
+     "sala": "Nave 73",
+     "ciudad": "Madrid",
+     "entradas": "https://nave73.es/la-perra-roja/"
+    },
+    {
+     "fecha": "2026-12-26",
+     "hora": "19:00",
+     "sala": "Nave 73",
+     "ciudad": "Madrid",
+     "entradas": "https://nave73.es/la-perra-roja/"
+    }
+   ]
+  },
+  {
+   "titulo": "Cuerpo de calle, ¿de dónde viene el aire?",
+   "sinopsis": "Nacida de una investigación en las calles de Usera y Chamartín, la pieza lleva a escena los gestos, ritmos y sonidos de los barrios. Cuatro intérpretes y un espacio sonoro celebran lo cotidiano con humor y un punto de absurdo.",
+   "categoria": [
+    "Teatro",
+    "Performance"
+   ],
+   "anoinicio": "2026",
+   "duracion": 65,
+   "edad": "",
+   "idioma": "Castellano",
+   "compania": "",
+   "cartel_origen": "https://nave73.es/wp-content/uploads/2026/11/CUERPO-DE-CALLE.jpg",
+   "fuente": "https://nave73.es/cuerpo-de-calle-de-donde-viene-el-aire/",
+   "equipo": [
+    {
+     "nombre": "Sonia Pérez Olmedillo",
+     "dep": "Dramaturgia"
+    },
+    {
+     "nombre": "Sonia Pérez Olmedillo",
+     "dep": "Dirección"
+    },
+    {
+     "nombre": "Alba Muñoz",
+     "dep": "Interpretación"
+    },
+    {
+     "nombre": "María San Miguel",
+     "dep": "Interpretación"
+    },
+    {
+     "nombre": "Noelia Iglesias",
+     "dep": "Interpretación"
+    },
+    {
+     "nombre": "Pablo Aragonés",
+     "dep": "Interpretación"
+    },
+    {
+     "nombre": "Laura Palacios",
+     "dep": "Producción"
+    },
+    {
+     "nombre": "Francisco Barceló",
+     "dep": "Iluminación"
+    },
+    {
+     "nombre": "Edurne Arizu",
+     "dep": "Sonido"
+    },
+    {
+     "nombre": "Diana Martínez del Río",
+     "dep": "Fotografía"
+    }
+   ],
+   "funciones": [
+    {
+     "fecha": "2027-01-07",
+     "hora": "20:00",
+     "sala": "Nave 73",
+     "ciudad": "Madrid",
+     "entradas": "https://nave73.es/cuerpo-de-calle-de-donde-viene-el-aire/"
+    },
+    {
+     "fecha": "2027-01-14",
+     "hora": "20:00",
+     "sala": "Nave 73",
+     "ciudad": "Madrid",
+     "entradas": "https://nave73.es/cuerpo-de-calle-de-donde-viene-el-aire/"
+    },
+    {
+     "fecha": "2027-01-21",
+     "hora": "20:00",
+     "sala": "Nave 73",
+     "ciudad": "Madrid",
+     "entradas": "https://nave73.es/cuerpo-de-calle-de-donde-viene-el-aire/"
+    },
+    {
+     "fecha": "2027-01-28",
+     "hora": "20:00",
+     "sala": "Nave 73",
+     "ciudad": "Madrid",
+     "entradas": "https://nave73.es/cuerpo-de-calle-de-donde-viene-el-aire/"
+    }
+   ]
+  },
+  {
+   "titulo": "Yo no he dicho eso",
+   "sinopsis": "Títeres, ventriloquía, danza y circo al servicio del absurdo: una pieza para burlarse de los filtros que nos imponemos cada día y reírnos de nuestros conflictos.",
+   "categoria": [
+    "Títeres",
+    "Circo",
+    "Danza"
+   ],
+   "anoinicio": "2026",
+   "duracion": 55,
+   "edad": "",
+   "idioma": "Castellano",
+   "compania": "Latshulaiba",
+   "cartel_origen": "https://nave73.es/wp-content/uploads/2026/12/YO-NO-HE-DICHO-ESO.jpg",
+   "fuente": "https://nave73.es/yo-no-he-dicho-eso/",
+   "equipo": [
+    {
+     "nombre": "Greta García",
+     "dep": "Dramaturgia"
+    },
+    {
+     "nombre": "Greta García",
+     "dep": "Dirección"
+    },
+    {
+     "nombre": "Greta García",
+     "dep": "Interpretación"
+    },
+    {
+     "nombre": "Sirio Rubio",
+     "dep": "Interpretación"
+    },
+    {
+     "nombre": "Alba Segovia",
+     "dep": "Iluminación"
+    },
+    {
+     "nombre": "Anna Jonsson",
+     "dep": "Escenografía"
+    },
+    {
+     "nombre": "Anna Jonsson",
+     "dep": "Vestuario"
+    },
+    {
+     "nombre": "Susana Hernández",
+     "dep": "Sonido"
+    },
+    {
+     "nombre": "Nuria Aguado",
+     "dep": "Fotografía"
+    }
+   ],
+   "funciones": [
+    {
+     "fecha": "2027-01-08",
+     "hora": "19:00",
+     "sala": "Nave 73",
+     "ciudad": "Madrid",
+     "entradas": "https://nave73.es/yo-no-he-dicho-eso/"
+    }
+   ]
+  },
+  {
+   "titulo": "Punto positivo",
+   "sinopsis": "Ramón atiende en una ONG a quienes acaban de recibir un diagnóstico de VIH. Un día llega Fran, un chico de su pasado, en estado de shock, y Ramón acaba contándole lo que nunca le dijo: su infancia, sus miedos y su propia relación con el virus.",
+   "categoria": [
+    "Comedia",
+    "Monólogo"
+   ],
+   "anoinicio": "2026",
+   "duracion": 60,
+   "edad": "",
+   "idioma": "Castellano",
+   "compania": "",
+   "cartel_origen": "https://nave73.es/wp-content/uploads/2026/11/PUNTO-POSITIVO.jpg",
+   "fuente": "https://nave73.es/punto-positivo/",
+   "equipo": [
+    {
+     "nombre": "Sergio Toyos",
+     "dep": "Dramaturgia"
+    },
+    {
+     "nombre": "Sergio Silva",
+     "dep": "Dramaturgia"
+    },
+    {
+     "nombre": "David Blanco",
+     "dep": "Dirección"
+    },
+    {
+     "nombre": "Sergio Silva",
+     "dep": "Interpretación"
+    },
+    {
+     "nombre": "Carlos García",
+     "dep": "Escenografía"
+    },
+    {
+     "nombre": "David Panadés",
+     "dep": "Sonido"
+    },
+    {
+     "nombre": "David Prada",
+     "dep": "Vestuario"
+    }
+   ],
+   "funciones": [
+    {
+     "fecha": "2027-01-09",
+     "hora": "19:00",
+     "sala": "Nave 73",
+     "ciudad": "Madrid",
+     "entradas": "https://nave73.es/punto-positivo/"
+    },
+    {
+     "fecha": "2027-01-16",
+     "hora": "19:00",
+     "sala": "Nave 73",
+     "ciudad": "Madrid",
+     "entradas": "https://nave73.es/punto-positivo/"
+    },
+    {
+     "fecha": "2027-01-23",
+     "hora": "19:00",
+     "sala": "Nave 73",
+     "ciudad": "Madrid",
+     "entradas": "https://nave73.es/punto-positivo/"
+    },
+    {
+     "fecha": "2027-01-30",
+     "hora": "19:00",
+     "sala": "Nave 73",
+     "ciudad": "Madrid",
+     "entradas": "https://nave73.es/punto-positivo/"
+    }
+   ]
+  },
+  {
+   "titulo": "Las niñas de Humenné",
+   "sinopsis": "Eslovaquia, 1942. Las chicas judías de Humenné son llamadas a trabajar en una fábrica y parten creyendo que viven una aventura. Fueron el primer convoy en llegar a Auschwitz. Basada en hechos reales; Premio Buero de Teatro Joven y candidata a los Max como espectáculo revelación.",
+   "categoria": [
+    "Teatro",
+    "Drama"
+   ],
+   "anoinicio": "2026",
+   "duracion": 60,
+   "edad": "",
+   "idioma": "Castellano",
+   "compania": "El Dado Teatro",
+   "cartel_origen": "https://nave73.es/wp-content/uploads/2026/12/LAS-NINAS-DE-HUMENNE.jpg",
+   "fuente": "https://nave73.es/las-ninas-de-humenne/",
+   "equipo": [
+    {
+     "nombre": "Pedro Martín Cedillo",
+     "dep": "Dramaturgia"
+    },
+    {
+     "nombre": "Ricardo Goñi",
+     "dep": "Dirección"
+    },
+    {
+     "nombre": "María Fernández",
+     "dep": "Interpretación"
+    },
+    {
+     "nombre": "Julia Balserini",
+     "dep": "Interpretación"
+    },
+    {
+     "nombre": "Gloria Díaz",
+     "dep": "Interpretación"
+    },
+    {
+     "nombre": "María Ordás",
+     "dep": "Interpretación"
+    },
+    {
+     "nombre": "Ricardo Goñi",
+     "dep": "Producción"
+    },
+    {
+     "nombre": "Trini León",
+     "dep": "Iluminación"
+    },
+    {
+     "nombre": "Max Ilzarbe",
+     "dep": "Ayudantía de dirección"
+    }
+   ],
+   "funciones": [
+    {
+     "fecha": "2027-01-10",
+     "hora": "19:00",
+     "sala": "Nave 73",
+     "ciudad": "Madrid",
+     "entradas": "https://nave73.es/las-ninas-de-humenne/"
+    },
+    {
+     "fecha": "2027-01-17",
+     "hora": "19:00",
+     "sala": "Nave 73",
+     "ciudad": "Madrid",
+     "entradas": "https://nave73.es/las-ninas-de-humenne/"
+    },
+    {
+     "fecha": "2027-01-24",
+     "hora": "19:00",
+     "sala": "Nave 73",
+     "ciudad": "Madrid",
+     "entradas": "https://nave73.es/las-ninas-de-humenne/"
+    },
+    {
+     "fecha": "2027-01-31",
+     "hora": "19:00",
+     "sala": "Nave 73",
+     "ciudad": "Madrid",
+     "entradas": "https://nave73.es/las-ninas-de-humenne/"
+    }
+   ]
+  },
+  {
+   "titulo": "Sin venir a cuento (historias alrededor de un puñetazo)",
+   "sinopsis": "Ana vuelve a casa por Lavapiés cuando un desconocido le da un puñetazo y nadie de los que lo ven la ayuda. La obra sigue su camino de Tirso de Molina a Lavapiés y las vidas de esos testigos silenciosos. Comedia coral de humor ácido.",
+   "categoria": [
+    "Comedia"
+   ],
+   "anoinicio": "2026",
+   "duracion": 80,
+   "edad": "",
+   "idioma": "Castellano",
+   "compania": "Nuevenovenos",
+   "cartel_origen": "https://nave73.es/wp-content/uploads/2026/12/SIN-VENIR-A-CUENTO.jpg",
+   "fuente": "https://nave73.es/sin-venir-a-cuento-historias-alrededor-de-un-punetazo/",
+   "equipo": [
+    {
+     "nombre": "Eva Redondo",
+     "dep": "Dramaturgia"
+    },
+    {
+     "nombre": "Eva Redondo",
+     "dep": "Dirección"
+    },
+    {
+     "nombre": "Fran Gil-Ortega",
+     "dep": "Dirección"
+    },
+    {
+     "nombre": "Irene Barsanti",
+     "dep": "Dirección"
+    },
+    {
+     "nombre": "Javier Madruga",
+     "dep": "Dirección"
+    },
+    {
+     "nombre": "Eva Redondo",
+     "dep": "Interpretación"
+    },
+    {
+     "nombre": "Fran Gil-Ortega",
+     "dep": "Interpretación"
+    },
+    {
+     "nombre": "Irene Barsanti",
+     "dep": "Interpretación"
+    },
+    {
+     "nombre": "Javier Madruga",
+     "dep": "Interpretación"
+    },
+    {
+     "nombre": "Leticia L. Karamazana",
+     "dep": "Iluminación"
+    },
+    {
+     "nombre": "Dani Ramírez",
+     "dep": "Fotografía"
+    }
+   ],
+   "funciones": [
+    {
+     "fecha": "2027-01-15",
+     "hora": "19:00",
+     "sala": "Nave 73",
+     "ciudad": "Madrid",
+     "entradas": "https://nave73.es/sin-venir-a-cuento-historias-alrededor-de-un-punetazo/"
+    },
+    {
+     "fecha": "2027-01-22",
+     "hora": "19:00",
+     "sala": "Nave 73",
+     "ciudad": "Madrid",
+     "entradas": "https://nave73.es/sin-venir-a-cuento-historias-alrededor-de-un-punetazo/"
+    },
+    {
+     "fecha": "2027-01-29",
+     "hora": "19:00",
+     "sala": "Nave 73",
+     "ciudad": "Madrid",
+     "entradas": "https://nave73.es/sin-venir-a-cuento-historias-alrededor-de-un-punetazo/"
+    }
+   ]
+  }
+ ]
+}

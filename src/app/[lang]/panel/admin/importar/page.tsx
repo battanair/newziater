@@ -14,8 +14,10 @@ import { EMAIL_ADMIN } from "@/components/EsAdmin";
 import { anadirCredito, crearPersonaSinCuenta } from "@/lib/client-data";
 import { clavesDe, normalizar } from "@/lib/claves";
 import escaleraJacob from "@/data/lotes/escalera-jacob.json";
+import azarte from "@/data/lotes/azarte.json";
+import nave73 from "@/data/lotes/nave73.json";
 
-type Miembro = { nombre: string; dep: string };
+type Miembro = { nombre: string; dep: string; titulo?: string };
 type FuncionLote = { fecha: string; hora: string; sala: string; ciudad: string; entradas: string };
 type ObraLote = {
   titulo: string; sinopsis: string; categoria: string[]; anoinicio: string; duracion: number; edad: string; idioma: string;
@@ -23,7 +25,7 @@ type ObraLote = {
 };
 type Lote = { nombre: string; sala: { nombre: string; ciudad: string; direccion: string; web: string; aforo: number; descripcion: string }; obras: ObraLote[] };
 
-const LOTES: Lote[] = [escaleraJacob as Lote];
+const LOTES: Lote[] = [azarte as Lote, nave73 as Lote, escaleraJacob as Lote];
 const espera = (ms: number) => new Promise((r) => setTimeout(r, ms));
 
 export default function ImportarPage() {
@@ -128,7 +130,7 @@ function Importar({ user }: { user: User }) {
             personas.set(k, pid);
           }
           tocadas.push(pid);
-          await anadirCredito({ id_obra: obraId, id_persona: pid, puesto: m.dep, titulo: m.dep, fecha_inicio: o.anoinicio, fecha_fin: "" }, false);
+          await anadirCredito({ id_obra: obraId, id_persona: pid, puesto: m.dep, titulo: (m.titulo || m.dep).slice(0, 150), fecha_inicio: o.anoinicio, fecha_fin: "" }, false);
         }
         await authFetch("/api/revalidar", { obras: [obraId], personas: [...new Set(tocadas)] }).catch(() => {});
         nuevas.push({ id: obraId, titulo: o.titulo });
@@ -152,7 +154,7 @@ function Importar({ user }: { user: User }) {
       <p className="eyebrow"><Link href="/panel/admin">Administración</Link></p>
       <h1 className="h1" style={{ marginTop: 8 }}>Importar obras</h1>
       {LOTES.length > 1 ? (
-        <select className="select" value={lote.nombre} onChange={(e) => setLote(LOTES.find((l) => l.nombre === e.target.value)!)}>
+        <select className="select" aria-label="Lote" value={lote.nombre} disabled={estado === "importando"} onChange={(e) => { setLote(LOTES.find((l) => l.nombre === e.target.value)!); setQuitar(new Set()); setLog([]); setCreadas([]); setEstado("idle"); }}>
           {LOTES.map((l) => <option key={l.nombre}>{l.nombre}</option>)}
         </select>
       ) : null}
@@ -170,7 +172,7 @@ function Importar({ user }: { user: User }) {
               <div>
                 <strong>{o.titulo}</strong> {ya ? <span className="chip">Ya está en Ziater</span> : null}
                 <div className="hint">{[o.categoria.join(", "), o.compania, `${o.funciones.length} funciones`, `desde ${o.anoinicio}`].filter(Boolean).join(" · ")}</div>
-                <div className="hint">{o.equipo.map((m) => `${m.nombre} (${m.dep})`).join(", ") || "Sin equipo"}</div>
+                <div className="hint">{o.equipo.map((m) => `${m.nombre} (${m.titulo || m.dep})`).join(", ") || "Sin equipo"}</div>
                 <a className="hint" href={o.fuente} target="_blank" rel="noopener noreferrer">Ver en la web de la sala (con su cartel)</a>
               </div>
             </li>
