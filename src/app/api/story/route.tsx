@@ -1,8 +1,9 @@
 import { ImageResponse } from "next/og";
 import { equipoDeObra, getObra, validId } from "@/lib/data";
 import { idiomaDe, traductor } from "@/lib/i18n";
-import { colorCartelOscuro, cld, nombreCompleto, partirFunciones, fechaCorta, periodo } from "@/lib/format";
+import { colorCartel, cld, nombreCompleto, partirFunciones, fechaCorta, periodo } from "@/lib/format";
 import { ipDe, limitar } from "@/lib/limite";
+import { suavizarHex } from "@/lib/tono";
 
 // Imagen vertical (1080×1920) para compartir una obra en stories de Instagram,
 // WhatsApp o TikTok. Solo usa datos públicos de la ficha.
@@ -13,8 +14,22 @@ import { ipDe, limitar } from "@/lib/limite";
 export const revalidate = 600;
 
 const W = 1080, H = 1920;
-const ORO = "#c9a063", PAPEL = "#f3ede2", TEXTO2 = "#d3c8b6", FONDO = "#131210";
+const TINTA = "#000000", MARFIL = "#f4efe2", TEXTO2 = "#1d1d1d", BLANCO = "#ffffff";
 const T_STORY = "c_fill,g_auto,w_792,h_1188/f_jpg,q_80";
+
+/** Tono del cartel: Cloudinary lo reduce a 1 píxel en BMP (sin comprimir) y se lee su color. */
+async function tonoCartel(cartel: string | undefined): Promise<string | null> {
+  const u = cld(cartel, "c_scale,w_1,h_1/f_bmp");
+  if (!u || !u.includes("res.cloudinary.com")) return null;
+  try {
+    const b = new Uint8Array(await (await fetch(u)).arrayBuffer());
+    const off = b[10] | (b[11] << 8) | (b[12] << 16) | (b[13] << 24);
+    if (b[0] !== 0x42 || b[1] !== 0x4d || off + 3 > b.length) return null;
+    return suavizarHex([b[off + 2], b[off + 1], b[off]], 0.8);
+  } catch {
+    return null;
+  }
+}
 
 async function fuente(familia: string, peso: number, texto: string): Promise<ArrayBuffer | null> {
   try {
@@ -59,49 +74,52 @@ export async function GET(req: Request) {
   // Solo carteles de Cloudinary (se piden en JPG; otros formatos como WebP no los admite el generador)
   const cartel = obra.cartel?.includes("res.cloudinary.com") ? cld(obra.cartel, T_STORY) : undefined;
 
-  const textoSerif = "ZIATER" + cabecera + obra.titulo + persona;
-  const textoSans = linea.toUpperCase() + linea + cuando + donde + papel + persona + " " + tr("Ficha completa en ziater.com") + "·–() " + periodo(obra.anoinicio, obra.anofin, lang);
-  const [serif, sans, sansB] = await Promise.all([fuente("Fraunces", 600, textoSerif), fuente("Source+Sans+3", 400, textoSans), fuente("Source+Sans+3", 600, textoSans)]);
+  const textoCond = (cabecera + obra.titulo + linea).toUpperCase();
+  const textoSans = linea + cuando + donde + papel + persona + " " + tr("Ficha completa en ziater.com") + "·–() " + periodo(obra.anoinicio, obra.anofin, lang);
+  const [cond, marca, sans, sansB, tono] = await Promise.all([
+    fuente("Barlow+Condensed", 800, textoCond), fuente("Archivo", 900, "ziater"), fuente("Archivo", 400, textoSans), fuente("Archivo", 700, textoSans), tonoCartel(obra.cartel),
+  ]);
   const fonts = [
-    ...(serif ? [{ name: "Fraunces", data: serif, weight: 600 as const, style: "normal" as const }] : []),
+    ...(cond ? [{ name: "Cond", data: cond, weight: 800 as const, style: "normal" as const }] : []),
+    ...(marca ? [{ name: "Marca", data: marca, weight: 900 as const, style: "normal" as const }] : []),
     ...(sans ? [{ name: "Sans", data: sans, weight: 400 as const, style: "normal" as const }] : []),
-    ...(sansB ? [{ name: "Sans", data: sansB, weight: 600 as const, style: "normal" as const }] : []),
+    ...(sansB ? [{ name: "Sans", data: sansB, weight: 700 as const, style: "normal" as const }] : []),
   ];
+  const fondo = tono ?? (cartel ? MARFIL : colorCartel(obra.id));
   // El cartel se adapta para que todo quepa entre las zonas que tapa Instagram
-  const PW = esElenco ? 500 : prox ? 580 : 640, PH = Math.round(PW * 1.5);
-  const tituloGrande = obra.titulo.length > 28 ? 72 : obra.titulo.length > 16 ? 88 : 104;
+  const PW = esElenco ? 470 : prox ? 540 : 600, PH = Math.round(PW * 1.5);
+  const tituloGrande = obra.titulo.length > 28 ? 92 : obra.titulo.length > 16 ? 118 : 140;
 
   const img = new ImageResponse(
     (
-      <div style={{ width: W, height: H, display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", background: FONDO, padding: "160px 90px 220px", fontFamily: "Sans", color: PAPEL }}>
-        <div style={{ display: "flex", alignItems: "center", gap: 14, fontFamily: "Fraunces", fontSize: 40, letterSpacing: 6, color: PAPEL }}>
-          <div style={{ width: 14, height: 14, borderRadius: 999, background: ORO }} />
-          ZIATER
+      <div style={{ width: W, height: H, display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", background: fondo, padding: "150px 90px 210px", fontFamily: "Sans", color: TINTA }}>
+        <div style={{ display: "flex", width: "100%", justifyContent: "space-between", alignItems: "flex-end", paddingBottom: 18, borderBottom: `8px solid ${TINTA}` }}>
+          <div style={{ display: "flex", fontFamily: "Marca", fontSize: 64, letterSpacing: -3, lineHeight: 1 }}>ziater</div>
+          <div style={{ display: "flex", fontFamily: "Cond", fontSize: 50, lineHeight: 1 }}>{cabecera.toUpperCase()}</div>
         </div>
-        <div style={{ display: "flex", marginTop: 48, fontFamily: "Fraunces", fontSize: 54, color: ORO }}>{cabecera}</div>
-        <div style={{ display: "flex", marginTop: 36, width: PW, height: PH, borderRadius: 26, overflow: "hidden", background: colorCartelOscuro(obra.id), boxShadow: "0 30px 80px rgba(0,0,0,.55)", alignItems: "flex-end", justifyContent: "flex-start" }}>
+        <div style={{ display: "flex", marginTop: 56, width: PW + 16, height: PH + 16, border: `8px solid ${TINTA}`, background: colorCartel(obra.id), boxShadow: `18px 18px 0 ${TINTA}`, alignItems: "flex-end", justifyContent: "flex-start" }}>
           {cartel ? (
             // eslint-disable-next-line @next/next/no-img-element
             <img src={cartel} width={PW} height={PH} style={{ width: PW, height: PH, objectFit: "cover" }} alt="" />
           ) : (
-            <div style={{ display: "flex", padding: 48, fontFamily: "Fraunces", fontSize: 72, lineHeight: 1.05, color: PAPEL }}>{obra.titulo}</div>
+            <div style={{ display: "flex", padding: 40, fontFamily: "Cond", fontSize: 84, lineHeight: 0.9 }}>{obra.titulo.toUpperCase()}</div>
           )}
         </div>
-        <div style={{ display: "flex", marginTop: 52, fontFamily: "Fraunces", fontSize: tituloGrande, lineHeight: 1.05, textAlign: "center", justifyContent: "center", maxWidth: 900 }}>{obra.titulo}</div>
+        <div style={{ display: "flex", marginTop: 56, fontFamily: "Cond", fontSize: tituloGrande, lineHeight: 0.9, textAlign: "center", justifyContent: "center", maxWidth: 900 }}>{obra.titulo.toUpperCase()}</div>
         {esElenco ? (
-          <div style={{ display: "flex", flexDirection: "column", alignItems: "center", marginTop: 24 }}>
-            <div style={{ display: "flex", fontSize: 44, fontWeight: 600 }}>{persona}</div>
-            {papel ? <div style={{ display: "flex", fontSize: 38, color: TEXTO2, marginTop: 6 }}>{papel}</div> : null}
+          <div style={{ display: "flex", flexDirection: "column", alignItems: "center", marginTop: 22 }}>
+            <div style={{ display: "flex", fontSize: 44, fontWeight: 700 }}>{persona}</div>
+            {papel ? <div style={{ display: "flex", fontSize: 38, color: TEXTO2, marginTop: 4 }}>{papel}</div> : null}
           </div>
         ) : null}
         {linea ? (
-          <div style={{ display: "flex", flexDirection: "column", alignItems: "center", marginTop: 40, padding: "24px 44px", borderRadius: 20, border: `2px solid ${ORO}` }}>
-            <div style={{ display: "flex", fontSize: 30, color: ORO, fontWeight: 600, letterSpacing: 2 }}>{linea.toUpperCase()}</div>
-            {cuando ? <div style={{ display: "flex", fontSize: 40, fontWeight: 600, marginTop: 8 }}>{cuando}</div> : null}
-            {donde ? <div style={{ display: "flex", fontSize: 36, color: TEXTO2, marginTop: 4 }}>{donde}</div> : null}
+          <div style={{ display: "flex", flexDirection: "column", alignItems: "center", marginTop: 40, padding: "22px 44px", background: BLANCO, border: `6px solid ${TINTA}` }}>
+            <div style={{ display: "flex", fontFamily: "Cond", fontSize: 40, lineHeight: 1 }}>{linea.toUpperCase()}</div>
+            {cuando ? <div style={{ display: "flex", fontSize: 40, fontWeight: 700, marginTop: 10 }}>{cuando}</div> : null}
+            {donde ? <div style={{ display: "flex", fontSize: 34, color: TEXTO2, marginTop: 4 }}>{donde}</div> : null}
           </div>
         ) : null}
-        <div style={{ display: "flex", marginTop: 44, fontSize: 34, color: TEXTO2 }}>{tr("Ficha completa en ziater.com")}</div>
+        <div style={{ display: "flex", marginTop: 40, fontSize: 34, fontWeight: 700 }}>{tr("Ficha completa en ziater.com")}</div>
       </div>
     ),
     { width: W, height: H, fonts: fonts.length ? fonts : undefined },

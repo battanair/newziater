@@ -71,3 +71,13 @@ export function useTono(cartel: string | undefined, luz = 0.74): string | undefi
   }, [url, luz]);
   return tono;
 }
+
+/** Igual que suavizar, pero en hexadecimal (para generadores de imágenes que no entienden hsl). */
+export function suavizarHex(rgb: [number, number, number], luz: number): string {
+  const [h, s] = suavizar(rgb, luz).match(/[\d.]+/g)!.map(Number);
+  const S = s / 100, L = luz;
+  const k = (n: number) => (n + h / 30) % 12;
+  const a = S * Math.min(L, 1 - L);
+  const f = (n: number) => Math.round(255 * (L - a * Math.max(-1, Math.min(k(n) - 3, 9 - k(n), 1))));
+  return "#" + [f(0), f(8), f(4)].map((x) => x.toString(16).padStart(2, "0")).join("");
+}
