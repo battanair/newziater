@@ -3,7 +3,7 @@ import { equipoDeObra, getObra, validId } from "@/lib/data";
 import { idiomaDe, traductor } from "@/lib/i18n";
 import { colorCartel, cld, nombreCompleto, partirFunciones, fechaCorta, periodo } from "@/lib/format";
 import { ipDe, limitar } from "@/lib/limite";
-import { suavizarHex } from "@/lib/tono";
+import { suavizarHex } from "@/lib/color";
 
 // Imagen vertical (1080×1920) para compartir una obra en stories de Instagram,
 // WhatsApp o TikTok. Solo usa datos públicos de la ficha.
